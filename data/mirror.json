@@ -11842,6 +11842,13 @@
 "size": 821007,
 "tag": "documents-2023-2"
 },
+"34ef8d94-1de1-46e2-9695-88b56e717772": {
+"asset": "P2026-0124__34ef8d94__Notice_Packet_-_Proof_of_Service-Service_Package-2026-11-30_v1.pdf",
+"case": "P2026-0124",
+"kind": "notice",
+"size": 1932926,
+"tag": "documents-2026"
+},
 "34f4bbc9-e93b-4259-b04a-a29e1ad6d033": {
 "asset": "P2024-0201__34f4bbc9__Photos_-Photos_color-2024-10-29_v1.pdf",
 "case": "P2024-0201",
@@ -29860,12 +29867,6 @@
 "size": 35485,
 "tag": "documents-2025-3"
 },
-"865f3233-de01-4601-a6db-b024f8addab0": {
-"asset": "P2026-0048__865f3233__Architectural_Plans-126_Logan_Ave_-_Planning_Board_set_PS_Architects_10-30-2026-2026-10-30_v1.pdf",
-"case": "P2026-0048",
-"kind": "plans",
-"size": 17223532
-},
 "86635a23-2a68-4491-9b2d-c89561bf5005": {
 "asset": "P23-010__86635a23__RESO_P23-010_119_Storms_Ave_B_15003_L_9.pdf",
 "case": "P23-010",
@@ -43032,6 +43033,13 @@
 "size": 124998,
 "tag": "documents-2024-2"
 },
+"c331eee6-a220-49b2-b469-8819dc92ff52": {
+"asset": "P2026-0194__c331eee6__RESO_P2023-0031_99_Provost_St_fka_420_Marin_AMD_B_11603_L_51_01.pdf",
+"case": "P2026-0194",
+"kind": "other:reso p2023 0031 99 provost st fka 420 marin amd b 11603 l 51",
+"size": 358077,
+"tag": "documents-2026"
+},
 "c333a273-ca77-490e-a759-c1fd1507543e": {
 "asset": "P2025-0095__c333a273__Other-P22-161_-_Planning_Approved_Set_-_235_12th_Street_Jersey_City_NJ_07310_v1.pdf",
 "case": "P2025-0095",
@@ -46463,6 +46471,13 @@
 "kind": "plans",
 "size": 25294635
 },
+"d317bc1c-1cac-4bf0-a6b0-637fc70f79dd": {
+"asset": "P2026-0048__d317bc1c__126_Logan_Ave_-_Planning_Board_Architectural_Set_Sign_seal_Ver_04_11.25.2026.pdf",
+"case": "P2026-0048",
+"kind": "plans",
+"size": 17747925,
+"tag": "documents-2026"
+},
 "d319681f-f0f3-418c-9ea2-6ae57d1574ad": {
 "asset": "P2024-0223__d319681f__Cover_Letter-Transmital_Letter_1-2025_-_3-5_Orchard-2025-01-31_v1.pdf",
 "case": "P2024-0223",
@@ -48806,12 +48821,6 @@
 "kind": "resolution",
 "size": 320500,
 "tag": "documents-2025-3"
-},
-"dbf824a2-2641-45b2-983c-f070d6820907": {
-"asset": "P2026-0124__dbf824a2__Affidavit_of_Ownership-Affidavit_of_Ownership-2026-07-31_v1.pdf",
-"case": "P2026-0124",
-"kind": "notice",
-"size": 281934
 },
 "dbf9ce85-e30a-438c-b031-c8eeb076d967": {
 "asset": "P2024-0163__dbf9ce85__10_Ownership_disclosure_form-10_disclosure_form-2024-08-16_v1.pdf",
