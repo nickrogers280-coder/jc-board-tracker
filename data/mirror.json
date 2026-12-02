@@ -1143,13 +1143,6 @@
 "size": 29882,
 "tag": "documents-2026"
 },
-"053b945c-75e4-433f-9923-8f8164ada60c": {
-"asset": "P2025-0067__053b945c__Architectural_Plans-Namdar_Lott_Street_UPDATED_Architectural_Plans_051226_Planning_Board_Set-2026-05-13_v1_SIGNED_BY_PLA",
-"case": "P2025-0067",
-"kind": "plans",
-"size": 109776913,
-"tag": "documents-2025-3"
-},
 "05408d92-8ff4-4bfa-8353-0ab7b8bd4f3e": {
 "asset": "P2024-0019__05408d92__Stormwater_Management_Report-Stormwater_Management_Report_248_Erie-2024-05-07_v1.pdf",
 "case": "P2024-0019",
@@ -47503,6 +47496,13 @@
 "size": 42115,
 "tag": "documents-2025"
 },
+"d6e8a12c-fbf5-4f1f-8d39-d44c71697475": {
+"asset": "Z2026-0052__d6e8a12c__93_BEACON_AVE_-_JCMUA_REVIEW_LETTER_-_PDF.pdf",
+"case": "Z2026-0052",
+"kind": "jcmua",
+"size": 129063,
+"tag": "documents-2026"
+},
 "d6ea5e5b-de50-4545-9dc5-97c6dd95491f": {
 "asset": "P2025-0149__d6ea5e5b__Planning_Approved_Signature_Set_-_Arch_P2025-0149_.pdf",
 "case": "P2025-0149",
@@ -48328,6 +48328,13 @@
 "case": "Z2025-0015",
 "kind": "other:other 84 coles v lapaglia esq v1",
 "size": 35809,
+"tag": "documents-2025-3"
+},
+"da62d7d2-27c3-4780-8091-bdfc87476988": {
+"asset": "P2025-0067__da62d7d2__Civil_Engineering_Plans-Namdar_AMENDED_Civil_Engineering_Plans_2026-05-08-2026-05-11_v1_SIGNED_BY_PLANNING.pdf",
+"case": "P2025-0067",
+"kind": "plans",
+"size": 121026431,
 "tag": "documents-2025-3"
 },
 "da6c0dcf-5916-495d-8a80-5ba830f719d9": {
@@ -54652,6 +54659,13 @@
 "kind": "other:principal points statement statement of principal points 85 ",
 "size": 177425,
 "tag": "documents-2023"
+},
+"f6139bd3-c885-4c15-8be2-0d1baa3806d1": {
+"asset": "P2026-0127__f6139bd3__135_Monticello_AVE_-_REVIEW_LETTER_-_PDF.pdf",
+"case": "P2026-0127",
+"kind": "jcmua",
+"size": 72191,
+"tag": "documents-2026"
 },
 "f614593c-dc4b-413d-a58c-de3f3259ceb0": {
 "asset": "P2024-0227__f614593c__6-24-25_JCPB_P2024-0227_209_Halladay_Street.pdf",
