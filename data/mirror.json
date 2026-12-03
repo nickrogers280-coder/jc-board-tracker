@@ -81,6 +81,13 @@
 "size": 390376,
 "tag": "documents-2024"
 },
+"005b2a63-3936-4cf7-9d6f-62889092f64f": {
+"asset": "P2026-0091__005b2a63__Notice_Packet_-_Proof_of_Service-Affidavit_of_Publication_and_Mailing_w_Exhibits_120826_PB_Hearing_-2026-12-01_v1.pdf",
+"case": "P2026-0091",
+"kind": "notice",
+"size": 39871994,
+"tag": "documents-2026"
+},
 "005d5d8e-e8df-425b-9d98-060d618a0d65": {
 "asset": "P2024-0200__005d5d8e__P2024-0200_146_Summit_StaffReport.pdf",
 "case": "P2024-0200",
@@ -718,6 +725,13 @@
 "kind": "notice",
 "size": 606327
 },
+"03ac406e-fe51-4f9a-96da-5707f33ae79a": {
+"asset": "P2026-0186__03ac406e__PS_24_220_Virginia_Ave__Transportation_Comments.pdf",
+"case": "P2026-0186",
+"kind": "other:ps 24 (220 virginia ave) transportation comments",
+"size": 251078,
+"tag": "documents-2026"
+},
 "03bbc5d9-9012-4e35-8e29-6607e079a8fd": {
 "asset": "Z2024-0060__03bbc5d9__Cover_Letter_-241_Clinton_-_As-Built_Reference_Sheet-2024-10-15_v1.pdf",
 "case": "Z2024-0060",
@@ -814,6 +828,13 @@
 "case": "P2023-0018",
 "kind": "plans",
 "size": 53320486,
+"tag": "documents-2023"
+},
+"04181ed3-b903-4f5f-87f4-a5f3209a23fd": {
+"asset": "P2023-0063__04181ed3__Review_Agent_Tax_Assessor.pdf",
+"case": "P2023-0063",
+"kind": "other:review agent tax assessor",
+"size": 317796,
 "tag": "documents-2023"
 },
 "0418d700-54a9-4cf9-a552-780825096056": {
@@ -3113,13 +3134,6 @@
 "size": 183406,
 "tag": "documents-2023"
 },
-"0e3b3259-f0b0-4811-b143-39b30f7aa0e3": {
-"asset": "P2024-0135__0e3b3259__RESO_P2024-0135_328_Halladay_Street_B_19007_L_30.pdf",
-"case": "P2024-0135",
-"kind": "other:reso p2024 0135 328 halladay street b 19007 l 30",
-"size": 299885,
-"tag": "documents-2024-2"
-},
 "0e466d3d-d5fb-4409-b33b-cac621739b5e": {
 "asset": "P2025-0129__0e466d3d__Cover_Letter-2861_JFK_Cover_letter_with_revision_narrative_4.2.26_-2026-04-02_v1.pdf",
 "case": "P2025-0129",
@@ -4125,7 +4139,7 @@
 "case": "Z2024-0062",
 "kind": "other:jcboa z2024 0062, 3489 jfk blvd.",
 "size": 448987,
-"tag": "documents-2024"
+"tag": "documents-2024-3"
 },
 "12c696b7-0bb0-4228-b6be-b2ec5745497f": {
 "asset": "Z2024-0023__12c696b7__Other_-H-24-0344_311_Varick_Street_Rear_Stair_COA_v1.pdf",
@@ -5683,7 +5697,7 @@
 "case": "P2023-0036",
 "kind": "plans",
 "size": 1211586,
-"tag": "documents-2023"
+"tag": "documents-2023-2"
 },
 "19e26cde-e7f7-4e9c-a8e1-20d1d753419a": {
 "asset": "P2024-0085__19e26cde__Traffic_Assessment_Report-TrafficReport_619MarinBlvd_071524-KLEIN_v1.pdf",
@@ -7321,6 +7335,13 @@
 "size": 6705537,
 "tag": "documents-2024-2"
 },
+"210988be-f438-450f-845a-234352ae9aac": {
+"asset": "P2025-0101__210988be__Subdivision_Deed-455_Third_Street_-_copy_of_the_recorded_subdivsion_deed-2026-11-18_v1.pdf",
+"case": "P2025-0101",
+"kind": "other:subdivision deed 455 third street copy of the recorded subdi",
+"size": 507591,
+"tag": "documents-2025-3"
+},
 "2122665d-3c0d-4f1e-90d2-5dab6426956b": {
 "asset": "P2023-0091__2122665d__GDA_Checklist_v1.pdf",
 "case": "P2023-0091",
@@ -8018,13 +8039,6 @@
 "kind": "other:cover letter xunru huang 117 neptune v1",
 "size": 131746,
 "tag": "documents-2025-3"
-},
-"24315e27-478b-462f-b9f5-0ae67c979161": {
-"asset": "P2026-0023__24315e27__RESO_P2026-0023_20_Long_Slip_2_Long_Slip_Washington_Blvd_B_7302_L_3.19_3.20_3.21_3.16_3.05.pdf",
-"case": "P2026-0023",
-"kind": "other:reso p2026 0023 20 long slip 2 long slip washington blvd b 7",
-"size": 219087,
-"tag": "documents-2026"
 },
 "2433b676-e6ba-45ce-8b3e-87f4a6d10db1": {
 "asset": "P2025-0049__2433b676__Resolution_-_Memorialized-30_Vroom_Street_Resolution_P20-138-2025-03-10_v1.pdf",
@@ -14671,6 +14685,13 @@
 "size": 232667,
 "tag": "documents-2023"
 },
+"41c5d1e0-c451-450e-8f87-3ca4be76dbd3": {
+"asset": "P2024-0008__41c5d1e0__RESO_P2024-0008_29-33_Division_St_B_9801_L_7_11.pdf",
+"case": "P2024-0008",
+"kind": "other:reso p2024 0008 29 33 division st b 9801 l 7 11",
+"size": 303051,
+"tag": "documents-2024-3"
+},
 "41d728d9-61ca-412a-834c-caac5b0f8262": {
 "asset": "Z2024-0023__41d728d9__RESO_Z2024-0023_311_Varick_Street_B_12808_L11.pdf",
 "case": "Z2024-0023",
@@ -16169,6 +16190,13 @@
 "size": 3734687,
 "tag": "documents-2025-3"
 },
+"4882c9d8-8c6b-499f-9b66-1aa61208fd9c": {
+"asset": "P2026-0091__4882c9d8__STAFF_MEMO_P2026-0091.pdf",
+"case": "P2026-0091",
+"kind": "staff-memo",
+"size": 586502,
+"tag": "documents-2026"
+},
 "48865d42-94ee-47c1-8b5c-473f97fbb485": {
 "asset": "P2024-0102__48865d42__Traffic_Assessment_Report-TrafficRpt_111ColdenStJC_020425-KLEIN_v1.pdf",
 "case": "P2024-0102",
@@ -16776,12 +16804,6 @@
 "kind": "resolution",
 "size": 725336,
 "tag": "documents-2024-3"
-},
-"4bb9bdc9-09e5-4502-9e80-a373cc2b4fba": {
-"asset": "P2026-0153__4bb9bdc9__Planning_Approved_Signature_Plans_-_ARCH_P2026-0153.pdf",
-"case": "P2026-0153",
-"kind": "plans",
-"size": 5185755
 },
 "4bb9f81a-fae3-4d8f-9374-323ef9939896": {
 "asset": "Z2024-0077__4bb9f81a__Resolution_-_Memorialized_-151_Broadway_Z20-026_Resolution-2024-12-19_v1.pdf",
@@ -17604,6 +17626,13 @@
 "size": 829527,
 "tag": "documents-2024-2"
 },
+"4f9dc9c8-e834-49cb-b2bc-2f2dceba9df3": {
+"asset": "P2024-0206__4f9dc9c8__Reso_22-04-20.pdf",
+"case": "P2024-0206",
+"kind": "other:reso",
+"size": 1854898,
+"tag": "documents-2024"
+},
 "4fa9a380-2d11-46ce-9bd0-71703be0e874": {
 "asset": "P2024-0093__4fa9a380__240628_52_Aetna_St_JCMUA_Review_Letter.pdf",
 "case": "P2024-0093",
@@ -18175,11 +18204,12 @@
 "kind": "application",
 "size": 967839
 },
-"527f2f50-e866-4e99-81d2-ad38208e012e": {
-"asset": "P2026-0091__527f2f50__Certified_200-foot_list-200ft_List_for_7_Waterfront_Way_1_-2026-09-28_v1.pdf",
-"case": "P2026-0091",
-"kind": "notice",
-"size": 16940890
+"527d961f-f01f-4315-a610-f70d1ce935c3": {
+"asset": "P2026-0138__527d961f__STAFF_MEMO_P2026-0138.pdf",
+"case": "P2026-0138",
+"kind": "staff-memo",
+"size": 425902,
+"tag": "documents-2026"
 },
 "52863f76-93da-4c3c-b4a8-dab0df2cc791": {
 "asset": "P2026-0099__52863f76__Notice_Sample___Draft-Notice_of_Hearing_-_364_5th-2026-09-30_v1.pdf",
@@ -18555,6 +18585,13 @@
 "kind": "staff-memo",
 "size": 214219,
 "tag": "documents-2025"
+},
+"5417780f-0640-4bc0-a0dc-480e334270a1": {
+"asset": "Z2026-0045__5417780f__11-5-26_JCBOA_Z2026-0045_64_Sackett_Street.pdf",
+"case": "Z2026-0045",
+"kind": "other:jcboa z2026 0045, 64 sackett street",
+"size": 534914,
+"tag": "documents-2026"
 },
 "542ddc16-9388-46f3-b739-c0bcc49adf92": {
 "asset": "P2025-0215__542ddc16__Affidavit_of_Ownership-Affidavit_of_Ownership_70_Mallory-2026-01-13_v1.pdf",
@@ -20498,6 +20535,13 @@
 "kind": "application",
 "size": 10914,
 "tag": "documents-2024-2"
+},
+"5d962651-202f-4a6a-a6ec-ccb53ac3f2c7": {
+"asset": "P2024-0135__5d962651__RESO_P2024-0135_328_Halladay_Street_B_19007_L_30.pdf",
+"case": "P2024-0135",
+"kind": "other:reso p2024 0135 328 halladay street b 19007 l 30",
+"size": 299885,
+"tag": "documents-2024-3"
 },
 "5d987725-7261-440d-82a6-089b8409f1db": {
 "asset": "P2025-0099__5d987725__RESO_P2025-0099_53_Beacon_Ave_SP_B_5905_L_14.pdf",
@@ -24316,13 +24360,6 @@
 "size": 379537,
 "tag": "documents-2024-2"
 },
-"6e1935b7-1f1b-46c9-967b-abe43b02fa7a": {
-"asset": "P2026-0186__6e1935b7__Architectural_Plans-17-2390-220-25-2000_Jersey_City_PS_24_Addition_Site_Plan_CS101_261015-2026-11-17_v1.pdf",
-"case": "P2026-0186",
-"kind": "plans",
-"size": 1322511,
-"tag": "documents-2026"
-},
 "6e1d202c-0dac-4509-8db2-84ee436ec0a8": {
 "asset": "Z2026-0052__6e1d202c__Photos-photo_1_93_Beacon-2026-10-05_v1.pdf",
 "case": "Z2026-0052",
@@ -25337,6 +25374,13 @@
 "kind": "application",
 "size": 1037692,
 "tag": "documents-2025-3"
+},
+"7245e09e-b0cc-4374-8799-5bffd8fc7a2b": {
+"asset": "P2026-0023__7245e09e__RESO_P2026-0023_20_Long_Slip_2_Long_Slip_Washington_Blvd_B_7302_L_3.19_3.20_3.21_3.16_3.05.pdf",
+"case": "P2026-0023",
+"kind": "other:reso p2026 0023 20 long slip 2 long slip washington blvd b 7",
+"size": 219087,
+"tag": "documents-2026"
 },
 "724d976e-cd66-4012-ac96-f8fcf08b4f08": {
 "asset": "Z2023-0022__724d976e__PLEASE_TAKE_FURTHER_NOTICE_that_application_materials_including_digital_plans_are_available_on_the_1_-170-VIRGINIA-AVE-2",
@@ -28009,6 +28053,13 @@
 "kind": "other:shadow study visual impact assessment k garfield ave shadow ",
 "size": 27298574,
 "tag": "documents-2024-2"
+},
+"7e41e92c-b5b8-4814-b347-19183f17879f": {
+"asset": "P2025-0186__7e41e92c__P2025-0186_130-Central-Ave_City-Planning-Approved-Signature-Set_Arch-Plans.pdf",
+"case": "P2025-0186",
+"kind": "plans",
+"size": 24431693,
+"tag": "documents-2025-3"
 },
 "7e484a7f-04fe-4b58-aaef-656b5d567475": {
 "asset": "Z22-087__7e484a7f__Arch_Change_Memo-Arch_plans_7-2024_-_30-32_Central-2024-09-30_v1.pdf",
@@ -45645,13 +45696,6 @@
 "size": 315125,
 "tag": "documents-2024"
 },
-"cf32cf17-b076-489c-9791-fa82ee532f60": {
-"asset": "P2025-0186__cf32cf17__Architectural_Plans-130_Central_Avenue_PD_03.13.2026_V2-2026-03-14_v1.pdf",
-"case": "P2025-0186",
-"kind": "plans",
-"size": 10341455,
-"tag": "documents-2025"
-},
 "cf36e602-92f0-481f-b0e7-bc0e97c6c283": {
 "asset": "P2024-0194__cf36e602__Zoning_Determination_Letter-Additional_Documentation-402_Central_Avenue_ZDL_signed-2024-04-15_v1_1_-2024-10-08_v1.pdf",
 "case": "P2024-0194",
@@ -46422,6 +46466,13 @@
 "kind": "other:other approval rationale v1",
 "size": 68931,
 "tag": "documents-2025"
+},
+"d2fe37d5-3740-4f4a-8648-8392d33e4037": {
+"asset": "P2026-0153__d2fe37d5__Planning_Approved_Signature_Plans_-_ARCH_P2026-0153.pdf",
+"case": "P2026-0153",
+"kind": "plans",
+"size": 13661942,
+"tag": "documents-2026"
 },
 "d3041963-db6f-4178-bc65-27903dca1bca": {
 "asset": "P2025-0154__d3041963__Water_Bill_Certificate-08_7.15.2025_Water_Clearance_Cert_request-2025-07-29_v1.pdf",
@@ -49426,6 +49477,13 @@
 "size": 28537,
 "tag": "documents-2024-2"
 },
+"dec057a2-0500-43f6-8b4e-c3831b4f0d92": {
+"asset": "P2025-0102__dec057a2__Subdivision_Deed-455_Third_Street_-_copy_of_the_recorded_subdivsion_deed-2026-11-18_v1.pdf",
+"case": "P2025-0102",
+"kind": "other:subdivision deed 455 third street copy of the recorded subdi",
+"size": 507591,
+"tag": "documents-2025-3"
+},
 "dec24e7b-82e3-45fc-b62f-2966065bede0": {
 "asset": "P2025-0016__dec24e7b__Notice_Packet_-_Proof_of_Service-Port_Liberte_Planning_Board_Package-2025-04-17_v1.pdf",
 "case": "P2025-0016",
@@ -51088,6 +51146,13 @@
 "size": 362871,
 "tag": "documents-2023"
 },
+"e5ae0a69-3dd3-4dcc-81ad-f93463c4d935": {
+"asset": "P2025-0239__e5ae0a69__RESO_P2025-0239_197_Webster_Ave_CORRECTIVE_B_2904_L_18.pdf",
+"case": "P2025-0239",
+"kind": "other:reso p2025 0239 197 webster ave corrective b 2904 l 18",
+"size": 279421,
+"tag": "documents-2025-3"
+},
 "e5b0e172-f499-44a0-b341-ede0ced29a40": {
 "asset": "P2025-0241__e5b0e172__RESO_P2025-0241_P2025-0242_676_Summit_AVe_SUB_and_SP_B_6601_L_36.pdf",
 "case": "P2025-0241",
@@ -51335,6 +51400,13 @@
 "case": "P2024-0069",
 "kind": "other:zoning determination letter additional documentation 31 moni",
 "size": 133057,
+"tag": "documents-2024-3"
+},
+"e697870c-e5c3-4486-ba7d-025b6b75dbc8": {
+"asset": "P2024-0206__e697870c__379_Communipaw_Aevnue_-_RDA_executed.pdf",
+"case": "P2024-0206",
+"kind": "other:379 communipaw aevnue rda executed",
+"size": 1747858,
 "tag": "documents-2024-3"
 },
 "e69a92ea-29af-49c7-ab91-98f3ab81c1dc": {
@@ -52492,6 +52564,13 @@
 "kind": "other:reso p2025 0252 369 371 whiton st b 19001 l 8 ext",
 "size": 299601,
 "tag": "documents-2025"
+},
+"ec51525b-093c-497c-b55d-addc019b44fb": {
+"asset": "P2026-0186__ec51525b__PS_24_Plan_Marked_Up_Plan_Comments_Transportation_Planning.pdf",
+"case": "P2026-0186",
+"kind": "plans",
+"size": 1408802,
+"tag": "documents-2026"
 },
 "ec519584-2a79-4e46-87dc-771210b2d87b": {
 "asset": "P2025-0079__ec519584__Other-01A_Addendum_to_GDA_30_River_Court_-_East_Hampton_Parking_Add_v1.pdf",
