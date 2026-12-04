@@ -4139,7 +4139,7 @@
 "case": "Z2024-0062",
 "kind": "other:jcboa z2024 0062, 3489 jfk blvd.",
 "size": 448987,
-"tag": "documents-2024-2"
+"tag": "documents-2024-3"
 },
 "12c696b7-0bb0-4228-b6be-b2ec5745497f": {
 "asset": "Z2024-0023__12c696b7__Other_-H-24-0344_311_Varick_Street_Rear_Stair_COA_v1.pdf",
@@ -8551,6 +8551,13 @@
 "size": 883567,
 "tag": "documents-2025-2"
 },
+"260b18d9-3af2-4a02-a478-015eb31f77f1": {
+"asset": "Z2026-0053__260b18d9__Subdivision_Plat-15_Laidlaw-Subdivision_Updated_11-12-2026-11-13_v1.pdf",
+"case": "Z2026-0053",
+"kind": "other:subdivision plat 15 laidlaw subdivision updated 11 13 v1",
+"size": 840506,
+"tag": "documents-2026"
+},
 "260f8ff2-57ed-4436-a1b7-9b385aae5c00": {
 "asset": "P2024-0118__260f8ff2__Other_-2024-09_SWM_Report_Sealed_v1.pdf",
 "case": "P2024-0118",
@@ -10835,6 +10842,13 @@
 "size": 754601,
 "tag": "documents-2024-3"
 },
+"304fcdcc-7fcf-464a-97e3-0e25f877e49b": {
+"asset": "P2026-0098__304fcdcc__STAFF_MEMO_P2026-0098_-_184_SOUTH_ST.pdf",
+"case": "P2026-0098",
+"kind": "staff-memo",
+"size": 467874,
+"tag": "documents-2026"
+},
 "3058eb53-d629-4ae1-856d-f6cc6fba213c": {
 "asset": "P2026-0018__3058eb53__Principal_Points_Statement-200_Greene_Street_-_Principal_Points_Statement-2026-02-13_v1.pdf",
 "case": "P2026-0018",
@@ -12176,6 +12190,13 @@
 "size": 53809,
 "tag": "documents-2023"
 },
+"3684b6ac-127b-46f0-82f4-764ae21916e5": {
+"asset": "P2026-0124__3684b6ac__Architectural_Plans-Architectural_Plan_10.28.2026-2026-10-28_v1.pdf",
+"case": "P2026-0124",
+"kind": "plans",
+"size": 21126020,
+"tag": "documents-2026"
+},
 "36856c0e-30bd-4855-b603-f6b04541480f": {
 "asset": "Z2024-0007__36856c0e__Notice_Packet_-_Proof_of_Service-Notice_Package_-_659_jersey-2024-10-17_v1.pdf",
 "case": "Z2024-0007",
@@ -12857,6 +12878,13 @@
 "case": "P2026-0049",
 "kind": "other:other 206 olean njdca cert for eplans signed v1",
 "size": 6665326
+},
+"39b5a917-c5a7-4af5-9320-2aaa964a3fda": {
+"asset": "Z2026-0052__39b5a917__Z2026-0052_-_93_Beacon_Avenue_-_Forestry_Comments.pdf",
+"case": "Z2026-0052",
+"kind": "forestry",
+"size": 621832,
+"tag": "documents-2026"
 },
 "39bfb476-bb70-409a-99ea-56617e5f9ab8": {
 "asset": "Z2025-0094__39bfb476__Property_Tax_Certificate-201_Newark_Avenue_Tax_PTD_Cert._Block_12702__Lot_5-2025-12-29_v1.pdf",
@@ -13745,6 +13773,13 @@
 "kind": "staff-memo",
 "size": 442055
 },
+"3dc3c495-3acb-4e39-a7a3-763329b66487": {
+"asset": "Z2026-0053__3dc3c495__Principal_Points_Statement-2026-10-09_-_Statement_of_Principal_Points_-_15-17_Laidlaw_Ave_1_-2026-10-15_v1.pdf",
+"case": "Z2026-0053",
+"kind": "other:principal points statement statement of principal points 15 ",
+"size": 303243,
+"tag": "documents-2026"
+},
 "3dc5df3a-3b45-4e8f-8a1c-6193e5e31d9f": {
 "asset": "P2025-0180__3dc5df3a__Photos-Photo-2026-01-28_v1.png",
 "case": "P2025-0180",
@@ -13891,13 +13926,6 @@
 "kind": "other:green area ratio (gar) table gar comment v1",
 "size": 7666,
 "tag": "documents-2025-3"
-},
-"3e609f15-e9f2-473f-9c7d-55ec92f13276": {
-"asset": "P2026-0098__3e609f15__Arch_Change_Memo-184_South_Street_-_GDA_Checklist_-_Architect_Response-2026-09-24_v1.pdf",
-"case": "P2026-0098",
-"kind": "plans",
-"size": 306096,
-"tag": "documents-2026"
 },
 "3e616209-d19a-430e-8faf-f66bea6fb9b1": {
 "asset": "Z2026-0045__3e616209__Determination_of_Significance_Memo-_Non-Historic_64_Sackett_Street_B-25-0498_1_-2026-08-18_v1.pdf",
@@ -17478,6 +17506,13 @@
 "case": "P2026-0109",
 "kind": "plans",
 "size": 14649697
+},
+"4ec15c20-417a-4227-9462-674a1ba2551e": {
+"asset": "P2026-0098__4ec15c20__Architectural_Plans-2026_12-02_-_184_South_Street_-_Planning_Set_-_Rev._02-2026-12-02_v1.pdf",
+"case": "P2026-0098",
+"kind": "plans",
+"size": 21175248,
+"tag": "documents-2026"
 },
 "4ecb1ad1-c379-4b52-98eb-60e923d4c389": {
 "asset": "P2024-0035__4ecb1ad1__10_Ownership_disclosure_form-Individual_Owner_-_135_Garfield-2024-02-19_v1.pdf",
@@ -22443,6 +22478,13 @@
 "size": 874541,
 "tag": "documents-2024"
 },
+"66752a1a-5fe5-434b-a9e3-2f3f366b8e43": {
+"asset": "Z2026-0053__66752a1a__10_Ownership_disclosure_form-10_disclosure_form_1_1_-2026-12-03_v1.pdf",
+"case": "Z2026-0053",
+"kind": "other:10% ownership disclosure form 10 disclosure form v1",
+"size": 123580,
+"tag": "documents-2026"
+},
 "667d2ea0-eeb8-4188-9d28-4b5641a5461f": {
 "asset": "P2023-0109__667d2ea0__2023_0109_216_Academy_Staff_Report.pdf",
 "case": "P2023-0109",
@@ -27041,6 +27083,13 @@
 "size": 902756,
 "tag": "documents-2025"
 },
+"79cec34f-c876-4d8e-8229-c2875beab97d": {
+"asset": "Z2026-0053__79cec34f__Photos-IMG_2800-2026-12-03_v1.jpeg",
+"case": "Z2026-0053",
+"kind": "other:photos img 2800 v1",
+"size": 3950326,
+"tag": "documents-2026"
+},
 "79d397c7-73ad-476a-93d6-8621583ba5d6": {
 "asset": "P2023-0031__79d397c7__RESO_P2023-0031_99_Provost_St_fka_420_Marin_AMD_B_11603_L_51_01.pdf",
 "case": "P2023-0031",
@@ -28345,6 +28394,13 @@
 "kind": "other:reso p2025 0257 147 academy st amd b 12309 l 3.01",
 "size": 380237,
 "tag": "documents-2025"
+},
+"7f434938-4217-4e3d-a3a2-648944bdb21b": {
+"asset": "P2024-0029__7f434938__P2024-0029_-_61-63_Van_Wagenen_Avenue_-_Forestry_Comments.docx",
+"case": "P2024-0029",
+"kind": "forestry",
+"size": 467362,
+"tag": "documents-2024-3"
 },
 "7f4d33c3-9b3f-4ecb-ad89-41907f6d1b7a": {
 "asset": "P2026-0028__7f4d33c3__Arch_Change_Memo-Old_signature_set_arch-2026-03-04_v1.PDF",
@@ -31498,13 +31554,6 @@
 "size": 262681,
 "tag": "documents-2024-3"
 },
-"8d1d4de0-8b16-4b0f-b9c2-0ea4458b2a2c": {
-"asset": "P2026-0124__8d1d4de0__Civil_Engineering_Plans-2026-09-25_Site_Plan_Set-2026-10-08_v1.pdf",
-"case": "P2026-0124",
-"kind": "plans",
-"size": 27987804,
-"tag": "documents-2026"
-},
 "8d1f9d57-a648-455d-95fc-1ec0fc22fd73": {
 "asset": "P23-083__8d1f9d57__206_Van_Vorst_St_-_00_Initial_Submission_Letter_Subdivision-206-VAN_VORST-ST-2023-09-15_v1.pdf",
 "case": "P23-083",
@@ -31899,6 +31948,13 @@
 "kind": "other:10% ownership disclosure form 10 brinkerhoff 10 disclosure v",
 "size": 150536,
 "tag": "documents-2025-3"
+},
+"8f42ffa8-7baa-4164-a8c6-6d9e0f403aab": {
+"asset": "Z2026-0053__8f42ffa8__Photos-IMG_2799-2026-12-03_v1.jpeg",
+"case": "Z2026-0053",
+"kind": "other:photos img 2799 v1",
+"size": 3450049,
+"tag": "documents-2026"
 },
 "8f446af3-2b2e-4b7d-8826-69c963220089": {
 "asset": "P2025-0212__8f446af3__Other-05_Parking_Location_Map_FINAL_v1.pdf",
@@ -38522,6 +38578,13 @@
 "size": 5975258,
 "tag": "documents-2025-2"
 },
+"aefc27cd-5732-41e7-9243-b615e56e8c6f": {
+"asset": "Z2026-0053__aefc27cd__Payroll_Tax_Certificatte-Tax_Cert_3-2026_-_15_Laidlaw_Copy-2026-10-15_v1.pdf",
+"case": "Z2026-0053",
+"kind": "tax-cert",
+"size": 24443,
+"tag": "documents-2026"
+},
 "af0132d6-73a5-498e-847b-13060a369264": {
 "asset": "P2025-0160__af0132d6__Principal_Points_Statement-Statement_of_Principal_Points_89_Ocean_Final_2_variances_9.22.26_18509023.1_-2026-09-22_v1.pd",
 "case": "P2025-0160",
@@ -40548,6 +40611,13 @@
 "case": "P2026-0064",
 "kind": "tax-cert",
 "size": 419589
+},
+"b78d7c85-233d-4897-8f76-ec84d7d1fa46": {
+"asset": "Z2026-0053__b78d7c85__Affidavit_of_Ownership-Affidavit_of_Ownership_-_15_Laidlaw-2026-10-15_v1.pdf",
+"case": "Z2026-0053",
+"kind": "notice",
+"size": 26059,
+"tag": "documents-2026"
 },
 "b78f1901-ccdd-4211-943c-e0cc2cea40f5": {
 "asset": "P2024-0118__b78f1901__Other_-Master_Deed_for_LHN_Condo_031723_v1.pdf",
@@ -50300,6 +50370,13 @@
 "kind": "other:other h14 276 v1",
 "size": 747595
 },
+"e2a5d316-d27e-4c2a-a73c-da58f6a12226": {
+"asset": "Z2026-0053__e2a5d316__General_Development_Application-15_Laidlaw_GDA_2_-2026-11-13_v1.pdf",
+"case": "Z2026-0053",
+"kind": "application",
+"size": 1139965,
+"tag": "documents-2026"
+},
 "e2a858e0-fd41-4626-8d0c-f641c71fe384": {
 "asset": "P2023-0001__e2a858e0__F1-Architectural_Plans_v1_markup.pdf",
 "case": "P2023-0001",
@@ -55364,6 +55441,13 @@
 "kind": "plans",
 "size": 13489325,
 "tag": "documents-2025-2"
+},
+"f8eef4b1-4928-4141-9e89-c4af52adc8d0": {
+"asset": "Z2026-0053__f8eef4b1__Photos-IMG_2798-2026-12-03_v1.jpeg",
+"case": "Z2026-0053",
+"kind": "other:photos img 2798 v1",
+"size": 3150126,
+"tag": "documents-2026"
 },
 "f8efce70-5684-429f-b27d-979af6801d51": {
 "asset": "P2023-0043__f8efce70__AC1-Traffic_Assessment_Report_v1.pdf",
