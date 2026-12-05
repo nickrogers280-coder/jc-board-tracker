@@ -37536,6 +37536,13 @@
 "size": 1514213,
 "tag": "documents-2025"
 },
+"aa31bc36-d710-4abe-a346-81fac33572ba": {
+"asset": "Z2026-0055__aa31bc36__Z2026-0055_533-Bergen-Ave_Civil-Plan_City-Planning-Approved-Signature-Set.pdf",
+"case": "Z2026-0055",
+"kind": "other:z2026 0055 533 bergen ave civil plan city planning approved ",
+"size": 2754317,
+"tag": "documents-2026"
+},
 "aa326b35-0b13-4df1-b8ff-fa3a38b4db46": {
 "asset": "P2025-0021__aa326b35__Affidavit_of_Ownership-511_Newark_Affidavit_of_Ownership-2025-01-22_v1.pdf",
 "case": "P2025-0021",
@@ -55635,6 +55642,13 @@
 "kind": "traffic",
 "size": 974279,
 "tag": "documents-2025-3"
+},
+"f9e2c774-085d-46cc-8e74-5019fb94a6c1": {
+"asset": "P2026-0124__f9e2c774__P2026-0124_Staff_Report_11.30.2026.pdf",
+"case": "P2026-0124",
+"kind": "staff-memo",
+"size": 1004893,
+"tag": "documents-2026"
 },
 "f9e4801a-dea8-4e7e-a04c-942625b761a9": {
 "asset": "P2025-0077__f9e4801a__Other-01C_Parking_Analysis_-_Phase_1_-_rvsd_1_River_Court_from_Stonefield_v1.pdf",
