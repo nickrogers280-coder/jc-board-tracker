@@ -1434,6 +1434,13 @@
 "size": 1490013,
 "tag": "documents-2025"
 },
+"06666002-59de-4c1d-bcd2-5bd34b3bbfd0": {
+"asset": "P2026-0187__06666002__Affidavit_of_Ownership-HPSCAN_20261118194740013_2026-11-18_194914313-2026-11-19_v1.pdf",
+"case": "P2026-0187",
+"kind": "notice",
+"size": 424391,
+"tag": "documents-2026"
+},
 "06676f83-0b32-4e1e-b527-6f401a9febd8": {
 "asset": "P2024-0098__06676f83__Other_-77_forrest_letter_-_cannabis_cultivation_-_waive_jcra_interest_1__v1.pdf",
 "case": "P2024-0098",
@@ -2162,7 +2169,7 @@
 "case": "P2025-0061",
 "kind": "resolution",
 "size": 239783,
-"tag": "documents-2025"
+"tag": "documents-2025-3"
 },
 "09c524f9-b4bd-490d-838d-535a0ec3a1c6": {
 "asset": "P23-084__09c524f9__Traffic_Assessment_Report-Traffic_Waiver_Approval_-_02_14_24_v1.pdf",
@@ -7521,6 +7528,13 @@
 "size": 205075,
 "tag": "documents-2026"
 },
+"21bc9c8a-560f-428d-8e7c-b8025bb2e25e": {
+"asset": "P2025-0168__21bc9c8a__Notice_Packet_-_Proof_of_Service-Affidavit_of_Service-2026-11-30_v1.pdf",
+"case": "P2025-0168",
+"kind": "notice",
+"size": 510777,
+"tag": "documents-2025-3"
+},
 "21c3610f-28d7-410d-b255-0d463e861bce": {
 "asset": "P2024-0052__21c3610f__Cover_Letter_-Change_Narative_4-2024_-_192_Cambridge-2024-04-29_v1.pdf",
 "case": "P2024-0052",
@@ -7548,6 +7562,13 @@
 "kind": "other:publication pkg 300 communipaw",
 "size": 3982669,
 "tag": "documents-2023-2"
+},
+"21e25803-d0b1-4c80-b15f-391dc6ccfbbc": {
+"asset": "P2026-0183__21e25803__Subdivision_Plat-41_Storm_Avenue_Metes_and_Bounds-2026-11-16_v1.pdf",
+"case": "P2026-0183",
+"kind": "other:subdivision plat 41 storm avenue metes and bounds v1",
+"size": 616019,
+"tag": "documents-2026"
 },
 "21e7e5eb-ef51-4f71-9e36-17c9e1d467cb": {
 "asset": "P2023-0032__21e7e5eb__8_P2023-0032_Principal_Points_Statement_-_Embankment_Plaza-145-THOMAS_GANGEMI-DR-2023-11-15_v1.pdf",
@@ -7845,13 +7866,6 @@
 "kind": "other:10% ownership disclosure form 10 disclsoure 364 fifth v1",
 "size": 89468,
 "tag": "documents-2026"
-},
-"233ae760-af5c-49a7-8c67-e03df8b35c60": {
-"asset": "Z2025-0081__233ae760__Resolution_-_Memorialized-Signed_Reso-_285.5_Third-2025-10-29_v1.pdf",
-"case": "Z2025-0081",
-"kind": "resolution",
-"size": 377760,
-"tag": "documents-2025"
 },
 "233defc4-7298-4811-825c-c3c87a5df817": {
 "asset": "P2026-0100__233defc4__Resolution_-_Memorialized-03_Resolution_Memorialized_-_P2025-0118_Site_Plan_Extension_8.26.2025-2026-06-23_v1.pdf",
@@ -13198,6 +13212,13 @@
 "size": 113117,
 "tag": "documents-2025"
 },
+"3b2daac8-a609-4941-b285-de720f936578": {
+"asset": "P2026-0187__3b2daac8__Arch_Change_Memo-421_New_York_Ave_Site_Amendment_letter_R-2026-11-19_v1.pdf",
+"case": "P2026-0187",
+"kind": "other:arch change memo 421 new york ave site amendment letter r v1",
+"size": 640813,
+"tag": "documents-2026"
+},
 "3b34367e-d0f9-4cda-bad1-bff597288168": {
 "asset": "P2024-0216__3b34367e__Cover_Letter_-Request_for_Extension_-_Plaza_8_DRAFT_11.22.24_16100492.1_16100992.1_-2024-11-22_v1.pdf",
 "case": "P2024-0216",
@@ -14003,6 +14024,13 @@
 "size": 308213,
 "tag": "documents-2023"
 },
+"3eb5068d-6506-40ba-a00d-9b5ca0cfc0d9": {
+"asset": "Z2025-0081__3eb5068d__RESO_Z2025-0081_285.5_3rd_St_VAR_B_11108_L_6.pdf",
+"case": "Z2025-0081",
+"kind": "resolution",
+"size": 218200,
+"tag": "documents-2025"
+},
 "3eb78d8c-8c99-49c6-90be-af42b285ad82": {
 "asset": "P2025-0176__3eb78d8c__251021_482_Communipaw_Ave_JCMUA_Review_Letter.pdf",
 "case": "P2025-0176",
@@ -14427,6 +14455,13 @@
 "kind": "other:20 south cove ave transportation comments",
 "size": 806029,
 "tag": "documents-2024-2"
+},
+"40972a5b-ecc3-4aaa-aeec-4b87e3fee532": {
+"asset": "P2026-0183__40972a5b__General_Development_Application-41-43_Storms_Ave_GDA-2026-11-19_v1.pdf",
+"case": "P2026-0183",
+"kind": "application",
+"size": 1152171,
+"tag": "documents-2026"
 },
 "4097e82f-1aaf-436a-b886-236b07580475": {
 "asset": "P2024-0140__4097e82f__Shadow_Study___Visual_Impact_Assessment-2024-07-01_-_Visual_Impact_Assessment_-_Shadow_Study_-_72_Montgomery_Street-2024",
@@ -15363,6 +15398,13 @@
 "kind": "tax-cert",
 "size": 62054,
 "tag": "documents-2024-3"
+},
+"44d8f5a4-89de-4ab1-954b-3b4a88e6c330": {
+"asset": "P2026-0187__44d8f5a4__Property_Tax_Certificate-1172.00_Tax_Cert_5-6-25-2026-11-19_v1.pdf",
+"case": "P2026-0187",
+"kind": "tax-cert",
+"size": 446502,
+"tag": "documents-2026"
 },
 "44e20621-2f87-462d-9008-707f1c6b0d0a": {
 "asset": "P2024-0189__44e20621__Marest_Workforce_Development_Pan.pdf",
@@ -24198,6 +24240,13 @@
 "kind": "other:other 455 third street jzn geotech report v1",
 "size": 3690056,
 "tag": "documents-2024"
+},
+"6d4b15d9-6b88-4645-bd15-662264209896": {
+"asset": "P2026-0183__6d4b15d9__Cover_Letter-Initial_Submission---41-43_Storms_Ave--Minor_Subdivision-2026-11-16_v1.pdf",
+"case": "P2026-0183",
+"kind": "other:cover letter initial submission 41 43 storms ave minor subdi",
+"size": 442385,
+"tag": "documents-2026"
 },
 "6d4c5228-3514-4bcc-968d-54841d2bd581": {
 "asset": "P2023-0044__6d4c5228__Fee_calcluation_worksheet_CURRENT_v1.pdf",
@@ -37869,13 +37918,6 @@
 "size": 261820,
 "tag": "documents-2023"
 },
-"ac08b923-5fc2-41e3-ba61-45ce35c91a57": {
-"asset": "P2025-0168__ac08b923__Affidavit_of_Ownership-Affidavit_of_Ownership-2026-09-29_v1.pdf",
-"case": "P2025-0168",
-"kind": "notice",
-"size": 40306,
-"tag": "documents-2025"
-},
 "ac1db6bf-16bd-4ad4-bead-29448344c16d": {
 "asset": "P2025-0159__ac1db6bf__RESO_P2025-0159_279_Communipaw_Ave_B_20303_L_21.pdf",
 "case": "P2025-0159",
@@ -39196,6 +39238,13 @@
 "kind": "survey",
 "size": 1450491,
 "tag": "documents-2024-3"
+},
+"b148edbb-226b-4fa9-9704-91d56a5cc493": {
+"asset": "P2026-0183__b148edbb__Subdivision_Plat-43_Storm_Avenue_Metes_and_Bounds-2026-11-16_v1.pdf",
+"case": "P2026-0183",
+"kind": "other:subdivision plat 43 storm avenue metes and bounds v1",
+"size": 616022,
+"tag": "documents-2026"
 },
 "b14b84ba-03ba-4c48-9557-303a5ccc0a6d": {
 "asset": "P2024-0003__b14b84ba__County_filing_confirmation_v1.pdf",
@@ -43456,6 +43505,13 @@
 "size": 71292,
 "tag": "documents-2025"
 },
+"c48478cf-fd06-4116-9a5a-848f447c1c3b": {
+"asset": "P2026-0187__c48478cf__General_Development_Application-GDA_Current_V2-2026-11-19_v1.pdf",
+"case": "P2026-0187",
+"kind": "application",
+"size": 878602,
+"tag": "documents-2026"
+},
 "c489263f-ec04-4683-aa96-1a3b0e555a99": {
 "asset": "P23-083__c489263f__Property_Tax_Certificate-TAX_CERTIF_-_2nd_Quarter_2024-2024-08-16_v1.pdf",
 "case": "P23-083",
@@ -44697,6 +44753,13 @@
 "kind": "other:other gda current 9.1 438 summit updated 6.11,24 v1",
 "size": 886804,
 "tag": "documents-2023"
+},
+"ca7a5b5f-574b-43bc-b71f-03f24aa4f77a": {
+"asset": "Z2026-0045__ca7a5b5f__64_Sackett_St._Z2026-0045_MUA_Review_001.pdf",
+"case": "Z2026-0045",
+"kind": "other:64 sackett st. z2026 0045(mua review)001",
+"size": 173890,
+"tag": "documents-2026"
 },
 "ca7daadd-96bc-46c2-ba05-78e0fbc6bbf2": {
 "asset": "P23-073__ca7daadd__P23-073-0242_530-548_Tonnelle_Staff_Report.pdf",
@@ -51429,6 +51492,13 @@
 "kind": "plans",
 "size": 15752707,
 "tag": "documents-2025-2"
+},
+"e67c609e-7de7-4364-9d60-50f67f72104f": {
+"asset": "P2026-0183__e67c609e__Affidavit_of_Ownership-Affidavit_of_Ownership--41-43_Storms-2026-11-16_v1.pdf",
+"case": "P2026-0183",
+"kind": "notice",
+"size": 134869,
+"tag": "documents-2026"
 },
 "e6811fa0-05d3-412e-9408-7d3075484da3": {
 "asset": "P2024-0127__e6811fa0__RESO_P2024-0127_2965_Kennedy_Blvd_B_9403_L_14.pdf",
