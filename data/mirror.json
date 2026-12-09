@@ -4231,6 +4231,13 @@
 "size": 231075,
 "tag": "documents-2025"
 },
+"1329362e-b213-42b5-9554-19f55081e510": {
+"asset": "Z2024-0009__1329362e__Survey-151_glenwood_survey-2025-12-17_v1.pdf",
+"case": "Z2024-0009",
+"kind": "survey",
+"size": 255069,
+"tag": "documents-2024-3"
+},
 "132ca969-61f3-4243-9804-3ba14c9424c0": {
 "asset": "P2025-0154__132ca969__10_Ownership_disclosure_form-05_10_disclosure_form_completed-2025-07-29_v1.pdf",
 "case": "P2025-0154",
@@ -10119,6 +10126,13 @@
 "kind": "other:2 p2023 0032 land swap 10 % ownership disclosure newport six",
 "size": 88773,
 "tag": "documents-2023"
+},
+"2ce8436f-4471-4fa6-b54e-0a6b5d87bd56": {
+"asset": "P2026-0174__2ce8436f__Staff_Memo_P2026-0174_-_Master_Plan_Consistency_Report.pdf",
+"case": "P2026-0174",
+"kind": "plans",
+"size": 405009,
+"tag": "documents-2026"
 },
 "2ced1f92-ed7b-4967-9d55-e7582c212ba0": {
 "asset": "Z2025-0062__2ced1f92__Principal_Points_Statement-63_Hutton_Principal_Points_9.23.25_-2025-10-31_v1.pdf",
@@ -24894,13 +24908,6 @@
 "kind": "other:zoning determination letter zdl 2025 615 jersey ave v1",
 "size": 251204
 },
-"6fc11715-faf0-49de-937c-5a6aaf8c059d": {
-"asset": "Z2024-0009__6fc11715__Other-cert_of_e-plans_-_wadid_v1.pdf",
-"case": "Z2024-0009",
-"kind": "plans",
-"size": 621605,
-"tag": "documents-2024-3"
-},
 "6fc24ab0-e82b-4ed4-8fdf-38423932230d": {
 "asset": "P2024-0082__6fc24ab0__Stormwater_Management_Report-11251-003_SWM_Engineers_Report_dsign-2025-05-13_v1.pdf",
 "case": "P2024-0082",
@@ -29280,6 +29287,13 @@
 "kind": "notice",
 "size": 55410,
 "tag": "documents-2026"
+},
+"8326431d-5960-493b-b4c4-faf7c1d7d3ea": {
+"asset": "Z2024-0009__8326431d__Photos-Rendering_photos.12.9.2025-2025-12-17_v1.pdf",
+"case": "Z2024-0009",
+"kind": "rendering",
+"size": 5596593,
+"tag": "documents-2024-3"
 },
 "83379021-68f2-4768-be22-a13981f11d4e": {
 "asset": "P23-083__83379021__General_Development_Application-GDA_Subdiv_1st_Revised_-_Revd_07_12_24-2024-08-16_v1.pdf",
@@ -46043,6 +46057,13 @@
 "size": 1188247,
 "tag": "documents-2023"
 },
+"d025f21a-bb3e-4a0c-9e82-23536babbe79": {
+"asset": "Z2024-0009__d025f21a__Other-architect_certification.11.11.2025_v1.pdf",
+"case": "Z2024-0009",
+"kind": "plans",
+"size": 656137,
+"tag": "documents-2024-3"
+},
 "d029cdec-1ddc-4101-a4e9-8924a7aa5416": {
 "asset": "Z2024-0016__d029cdec__Property_Tax_Certificate-07_Tax_clearance_819_Bergen_8_Highland_Feb_2024-2024-04-11_v1.pdf",
 "case": "Z2024-0016",
@@ -46675,6 +46696,13 @@
 "kind": "other:cover letter xunru huang v1",
 "size": 110228,
 "tag": "documents-2025-2"
+},
+"d31de431-4d21-40ac-8ecc-2be94398a00b": {
+"asset": "P2026-0138__d31de431__10_Ownership_disclosure_form-Disclosure_Statement_612_Communipaw-2026-12-08_v1.pdf",
+"case": "P2026-0138",
+"kind": "other:10% ownership disclosure form disclosure statement 612 commu",
+"size": 17295,
+"tag": "documents-2026"
 },
 "d322049f-74c2-4f7e-b7b8-f9a0f3b0d139": {
 "asset": "P2024-0135__d322049f__10_Ownership_disclosure_form-10_ownership_disclosure-_Revised-2024-09-27_v1.pdf",
@@ -52047,6 +52075,13 @@
 "size": 267640,
 "tag": "documents-2024-2"
 },
+"e8659553-b8cd-48b0-8c20-327214653332": {
+"asset": "P2025-0168__e8659553__P2025-0168_111_Thomas_McGovern_StaffReport.pdf",
+"case": "P2025-0168",
+"kind": "staff-memo",
+"size": 475733,
+"tag": "documents-2025"
+},
 "e868b65f-c27e-4b13-850b-5841eefeee1a": {
 "asset": "P2025-0176__e868b65f__Demolition_Determination_Memo-723_Grand_Street_B-25-2394-2026-02-05_v1.pdf",
 "case": "P2025-0176",
@@ -55733,6 +55768,13 @@
 "kind": "tax-cert",
 "size": 201868,
 "tag": "documents-2025-2"
+},
+"f9f0b866-6f35-48b3-89cd-29bd8dd4c6d6": {
+"asset": "P2026-0174__f9f0b866__Proposed_ROZ_Expansion_Map.pdf",
+"case": "P2026-0174",
+"kind": "other:proposed roz expansion map",
+"size": 540387,
+"tag": "documents-2026"
 },
 "fa06a959-a683-4382-b16c-284f2d193604": {
 "asset": "P2025-0081__fa06a959__Other-LNYS03202510_pdf_preview_-_Ad_Confirmation_v1.pdf",
