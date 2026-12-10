@@ -17343,6 +17343,13 @@
 "size": 2646606,
 "tag": "documents-2025-3"
 },
+"4dbaf45d-0e78-4142-b3ca-d5fcb9d77ecf": {
+"asset": "P2024-0029__4dbaf45d__Water_Bill_Certificate-Water_Certification_Response-2026-11-18_v1.pdf",
+"case": "P2024-0029",
+"kind": "other:water bill certificate water certification response v1",
+"size": 39239,
+"tag": "documents-2024-3"
+},
 "4dc2afdb-61d0-4144-992a-8df815605d9a": {
 "asset": "P21-091__4dc2afdb__211105_14-16_Burma_Rd_Amnd_Reso.pdf.pdf",
 "case": "P21-091",
@@ -21936,6 +21943,13 @@
 "kind": "other:determination of significance memo 16 harmon street b 24 254",
 "size": 130637,
 "tag": "documents-2025-3"
+},
+"62f938c1-afdc-4ec0-a509-bbc6b5a7de15": {
+"asset": "P2024-0029__62f938c1__General_Development_Application-GDA_-_Version_9.1-2026-11-18_v1.pdf",
+"case": "P2024-0029",
+"kind": "application",
+"size": 1229702,
+"tag": "documents-2024-3"
 },
 "62fc2738-b0c3-47d8-af04-27e348eb3516": {
 "asset": "P2025-0066__62fc2738__Other-Building_Signage_Package_022825__v1.pdf",
@@ -31239,6 +31253,13 @@
 "size": 975244,
 "tag": "documents-2024"
 },
+"8bda8fb4-bc0e-4291-8e39-ad27b5f31f1f": {
+"asset": "P2024-0029__8bda8fb4__Traffic_Assessment_Report-Traffic_Report_v1.pdf",
+"case": "P2024-0029",
+"kind": "traffic",
+"size": 1378555,
+"tag": "documents-2024-3"
+},
 "8bdb54b9-0c94-4df2-9c88-942d0b5bf1fb": {
 "asset": "P2026-0082__8bdb54b9__Resolution_-_Memorialized-Reso_P22-2026-05-18_v1.pdf",
 "case": "P2026-0082",
@@ -34124,6 +34145,13 @@
 "size": 175548,
 "tag": "documents-2026"
 },
+"9933ac1a-4d00-4b50-b41b-ee3fa8c727fd": {
+"asset": "P2024-0029__9933ac1a__10_Ownership_disclosure_form-10_Ownership_disclosure_form-2026-11-18_v1.pdf",
+"case": "P2024-0029",
+"kind": "other:10% ownership disclosure form 10 ownership disclosure form v",
+"size": 486377,
+"tag": "documents-2024-3"
+},
 "993b0013-b7a0-4a46-8b32-ea9c5767482d": {
 "asset": "P2025-0116__993b0013__Fee_calcluation_worksheet_CURRENT.pdf",
 "case": "P2025-0116",
@@ -36278,6 +36306,13 @@
 "size": 113433,
 "tag": "documents-2024"
 },
+"a380610b-2c33-48c0-855a-24d9363d4d40": {
+"asset": "P2024-0029__a380610b__Affidavit_of_Ownership-Affidavit_of_Ownership-2026-11-18_v1.pdf",
+"case": "P2024-0029",
+"kind": "notice",
+"size": 33179,
+"tag": "documents-2024-3"
+},
 "a388962f-d208-430f-87c3-ce3816cdd21f": {
 "asset": "P2023-0026__a388962f__RESO_P2023-0026_81_Palisade_Ave_B_8304_L_32.pdf",
 "case": "P2023-0026",
@@ -37396,6 +37431,13 @@
 "kind": "other:principal points statement 02. city pb principal points stat",
 "size": 7417,
 "tag": "documents-2026"
+},
+"a9070e03-a920-464e-89e2-65b8ff16c26d": {
+"asset": "P2024-0029__a9070e03__Affordable_Housing_Checklist_Form-Affordable_Housing_Checklist_Form-2026-11-18_v1.pdf",
+"case": "P2024-0029",
+"kind": "affordable",
+"size": 178206,
+"tag": "documents-2024-3"
 },
 "a90eaf3a-8414-4efd-81c4-37c19d27a140": {
 "asset": "P2024-0035__a90eaf3a__Stormwater_Management_Report-SMR_1-2025_-_135_Garfield-2025-02-05_v1.pdf",
@@ -40211,6 +40253,13 @@
 "size": 385794,
 "tag": "documents-2023-2"
 },
+"b588ea88-b5aa-4e2e-91d1-acadbde2c645": {
+"asset": "P2024-0029__b588ea88__Arch_Change_Memo-Van_Wagenen_ARch_Change_Letter_11.24.2026-2026-11-24_v1.pdf",
+"case": "P2024-0029",
+"kind": "other:arch change memo van wagenen arch change letter v1",
+"size": 142949,
+"tag": "documents-2024-3"
+},
 "b58fd51e-4f15-4b85-be8a-eaaf9d56e43c": {
 "asset": "P2023-0062__b58fd51e__GDA_Checklist_p2023-0062.pdf",
 "case": "P2023-0062",
@@ -42875,6 +42924,13 @@
 "size": 87089,
 "tag": "documents-2023"
 },
+"c1cad0be-2900-4113-869b-536aa2c24969": {
+"asset": "P2024-0029__c1cad0be__Property_Tax_Certificate-Tax_certifications_October_2026-2026-11-18_v1.pdf",
+"case": "P2024-0029",
+"kind": "tax-cert",
+"size": 119449,
+"tag": "documents-2024-3"
+},
 "c1d1844e-a500-4ce0-9798-3e980289e8be": {
 "asset": "P2025-0058__c1d1844e__Resolution_-_Memorialized-RESO_P23-023_125_Christopher_Columbus_Drive_B_12901_L_4-2025-03-27_v1.pdf",
 "case": "P2025-0058",
@@ -44273,13 +44329,6 @@
 "kind": "forestry",
 "size": 13383,
 "tag": "documents-2025"
-},
-"c813ee88-1f81-4066-8d4b-b8cbc8cbf88d": {
-"asset": "P2024-0029__c813ee88__2a_Affidavit_of_Ownership_-Affidavit_of_Ownership_signed-2024-02-09_v1.pdf",
-"case": "P2024-0029",
-"kind": "notice",
-"size": 33179,
-"tag": "documents-2024-3"
 },
 "c81d3a8e-6587-4674-b414-0693eaf63294": {
 "asset": "P2024-0126__c81d3a8e__Survey-853_Jersey_Avenue_P2024-0126_-_Survey_-_Revised_9.20.24_-2024-10-29_v2.pdf",
@@ -51764,13 +51813,6 @@
 "size": 160752,
 "tag": "documents-2025-3"
 },
-"e73117b2-b46f-4568-be96-443ee4304cb0": {
-"asset": "P2024-0029__e73117b2__2c_10_Ownership_disclosure_form-Ownership_Disclosure_Statement-2024-02-09_v1.pdf",
-"case": "P2024-0029",
-"kind": "other:2c 10% ownership disclosure form ownership disclosure statem",
-"size": 486377,
-"tag": "documents-2024-3"
-},
 "e734fc0c-5591-4075-8866-29555c8ac1fa": {
 "asset": "P2024-0182__e734fc0c__Transcript-5.26.2026_Mini_Hearing_Transcript-2026-06-01_v1.pdf",
 "case": "P2024-0182",
@@ -54064,6 +54106,13 @@
 "kind": "plans",
 "size": 147444,
 "tag": "documents-2024"
+},
+"f23c6642-ef15-48e6-884d-7d06d2232c69": {
+"asset": "P2024-0029__f23c6642__Survey-Survey-2026-11-18_v1.pdf",
+"case": "P2024-0029",
+"kind": "survey",
+"size": 265825,
+"tag": "documents-2024-3"
 },
 "f23d08ee-da91-41e7-8a1e-35080a82bffa": {
 "asset": "P2025-0030__f23d08ee__Property_Tax_Certificate-RESO_P21-134_120_Storms_Ave_B_15004_L_23.02-2025-02-05_v1.pdf",
