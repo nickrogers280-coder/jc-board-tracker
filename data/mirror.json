@@ -2169,7 +2169,7 @@
 "case": "P2025-0061",
 "kind": "resolution",
 "size": 239783,
-"tag": "documents-2025"
+"tag": "documents-2025-3"
 },
 "09c524f9-b4bd-490d-838d-535a0ec3a1c6": {
 "asset": "P23-084__09c524f9__Traffic_Assessment_Report-Traffic_Waiver_Approval_-_02_14_24_v1.pdf",
@@ -6789,6 +6789,13 @@
 "size": 30416,
 "tag": "documents-2025"
 },
+"1e87e467-270d-4159-974b-d16547b5cbef": {
+"asset": "P2026-0170__1e87e467__Property_Tax_Certificate-20261028120202190-2026-12-04_v1.pdf",
+"case": "P2026-0170",
+"kind": "tax-cert",
+"size": 31058,
+"tag": "documents-2026"
+},
 "1e91a654-7252-4a61-90bf-d06d56f6c67a": {
 "asset": "P2024-0191__1e91a654__Affidavit_of_Ownership_-251_AFFIDAVIT_OF_OWNERSHIP-2024-10-02_v1.pdf",
 "case": "P2024-0191",
@@ -11077,6 +11084,13 @@
 "kind": "other:jcpb p2024 0116, 2 38 journal square",
 "size": 497196,
 "tag": "documents-2024-2"
+},
+"316b350c-a1c5-40bb-99a8-f8c8ac3d953a": {
+"asset": "P2026-0170__316b350c__Affidavit_of_Ownership-Affidavit_of_Ownership_signed_new-2026-11-23_v1.pdf",
+"case": "P2026-0170",
+"kind": "notice",
+"size": 21549,
+"tag": "documents-2026"
 },
 "318a2bde-7ace-4231-b8e7-08141872f2b1": {
 "asset": "P2025-0034__318a2bde__RESO_P2025-0034_319_Grant_Ave_Cellular_B_21802_L_9.01.pdf",
@@ -45594,6 +45608,13 @@
 "size": 17221171,
 "tag": "documents-2024-3"
 },
+"cde6394a-392d-447b-bfaa-6e5654282020": {
+"asset": "P2025-0264__cde6394a__30_Journal_Square_-_Plan_Review_Report.pdf",
+"case": "P2025-0264",
+"kind": "plans",
+"size": 621296,
+"tag": "documents-2025"
+},
 "cded7919-eaed-40f3-a112-cb2576c0e4eb": {
 "asset": "P2025-0185__cded7919__Other-PS_S_NJDCA_Cert_for_eplans_v1.pdf",
 "case": "P2025-0185",
@@ -53953,13 +53974,6 @@
 "kind": "tax-cert",
 "size": 60455,
 "tag": "documents-2026"
-},
-"f19a30b8-bda6-4d60-b388-790d6403f3af": {
-"asset": "P2025-0264__f19a30b8__Resolution_-_Memorialized-Amended_Prelim_Final_Site_Plan_Resolution_P19-078_102919_1_-2025-12-19_v1.pdf",
-"case": "P2025-0264",
-"kind": "plans",
-"size": 2294514,
-"tag": "documents-2025"
 },
 "f1afa821-e77f-4c33-a1bd-31e9d8cd0dc4": {
 "asset": "P2025-0176__f1afa821__723_Grand_St_Transportation_Comments.pdf",
