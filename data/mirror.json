@@ -2640,6 +2640,13 @@
 "size": 22712,
 "tag": "documents-2026"
 },
+"0be726fa-33d9-444f-8516-905c1dfc46ec": {
+"asset": "P2026-0143__0be726fa__Other-Administrative_Amendment_Landscape_Narrative_Letter_v1.pdf",
+"case": "P2026-0143",
+"kind": "other:other administrative amendment landscape narrative letter v1",
+"size": 304574,
+"tag": "documents-2026"
+},
 "0beb93bb-a735-4d44-9fee-a5207899c118": {
 "asset": "P2026-0025__0beb93bb__Property_Tax_Certificate-Updated_Tax_Cert-2026-03-16_v1.pdf",
 "case": "P2026-0025",
@@ -5177,6 +5184,13 @@
 "size": 193237,
 "tag": "documents-2025"
 },
+"177f81fa-4c22-4bf2-a14c-d4425b2b9e14": {
+"asset": "P2026-0160__177f81fa__Property_Tax_Certificate-Proof_of_Taxes_paid_thru_4th_Quarter_of_2025_lots_43-48_-2026-10-12_v1.pdf",
+"case": "P2026-0160",
+"kind": "tax-cert",
+"size": 282649,
+"tag": "documents-2026"
+},
 "17916a55-5741-497f-b866-cbf2ae14b183": {
 "asset": "Z2025-0047__17916a55__REC-041907-2025_150.00_Fee_Payment_applied_to_Z2025-0047.pdf",
 "case": "Z2025-0047",
@@ -7362,6 +7376,13 @@
 "kind": "other:subdivision deed 455 third street copy of the recorded subdi",
 "size": 507591,
 "tag": "documents-2025-3"
+},
+"210e8fa6-9a60-4b80-babb-4011034daed8": {
+"asset": "P2026-0183__210e8fa6__Notice_Sample___Draft-41-43_Storms--public_notice_rev_d_12.11.26_-2026-12-11_v2.pdf",
+"case": "P2026-0183",
+"kind": "notice",
+"size": 221455,
+"tag": "documents-2026"
 },
 "2122665d-3c0d-4f1e-90d2-5dab6426956b": {
 "asset": "P2023-0091__2122665d__GDA_Checklist_v1.pdf",
@@ -13134,6 +13155,13 @@
 "case": "Z2026-0041",
 "kind": "demolition",
 "size": 132932,
+"tag": "documents-2026"
+},
+"3ac52054-7d81-42b6-a4b1-d48275cdc48c": {
+"asset": "P2026-0160__3ac52054__Other-2861_JFK_Blvd_-_Compliance_Letter_2026-11-24_v1.pdf",
+"case": "P2026-0160",
+"kind": "other:other 2861 jfk blvd compliance letter v1",
+"size": 113392,
 "tag": "documents-2026"
 },
 "3acefcfe-c015-4472-a325-61bb16c19d3a": {
@@ -20579,6 +20607,13 @@
 "kind": "other:00 initial submission letter 05 01 23( .1) 616 communipaw av",
 "size": 207576,
 "tag": "documents-2023"
+},
+"5d2fb7e6-8272-490f-a4ee-3a3f938edb56": {
+"asset": "P2026-0143__5d2fb7e6__Civil_Change_Memo-2026-09-17_Narrative_of_Changes-Civil-2026-09-18_v1.pdf",
+"case": "P2026-0143",
+"kind": "other:civil change memo narrative of changes civil v1",
+"size": 308111,
+"tag": "documents-2026"
 },
 "5d321bf9-cfc9-4666-ab5f-9bd7418233e6": {
 "asset": "P2024-0092__5d321bf9__Other_-2024-03-18_Hines_Zoning_Diagrams_v1.pdf",
@@ -35171,6 +35206,13 @@
 "size": 97681,
 "tag": "documents-2024-2"
 },
+"9e03690d-f5d4-4f0a-a517-d33a18da8aa3": {
+"asset": "P2026-0160__9e03690d__Civil_Change_Memo-20260925_-_1675_-_JFK_-_planning_submission_revision_narrative_Rev_20261120_Civil-2026-11-24_v1.pdf",
+"case": "P2026-0160",
+"kind": "other:civil change memo 1675 jfk planning submission revision narr",
+"size": 307428,
+"tag": "documents-2026"
+},
 "9e06c918-aa70-46bc-afbf-7ed3ed600b32": {
 "asset": "Z2025-0029__9e06c918__Other-114_Brunswick-NJDCA_Cert_for_eplans_v1.pdf",
 "case": "Z2025-0029",
@@ -40981,6 +41023,13 @@
 "size": 129625,
 "tag": "documents-2022"
 },
+"b8b09a9c-26b7-401f-983a-8b708cfe6d90": {
+"asset": "P2026-0160__b8b09a9c__Survey-01_2025-10-24_-_2861_Kennedy_Blvd_-_Preliminary_Final_Major_Site_Plan_Submission_CIVIL_-_SURVEY_ONLY-2026-11-22_v",
+"case": "P2026-0160",
+"kind": "plans",
+"size": 1949090,
+"tag": "documents-2026"
+},
 "b8b7b0f6-e03a-4730-bcf4-c9714dec22aa": {
 "asset": "P2025-0228__b8b7b0f6__P2025-0228_468_Manila_Staff_Report.pdf",
 "case": "P2025-0228",
@@ -44240,6 +44289,13 @@
 "size": 150661644,
 "tag": "documents-2025-2"
 },
+"c78593d1-4a61-4539-9ef0-f63be985dfb9": {
+"asset": "P2026-0097__c78593d1__Planning_Approved_Signature_Plans_-_P2026-0097.pdf",
+"case": "P2026-0097",
+"kind": "plans",
+"size": 28806672,
+"tag": "documents-2026"
+},
 "c7890eba-2340-4201-a1e2-4a9a97b55e50": {
 "asset": "P2025-0033__c7890eba__General_Development_Application-GDA_Form_8.3_fillable_V3-2025-02-12_v1.pdf",
 "case": "P2025-0033",
@@ -44892,6 +44948,13 @@
 "kind": "other:z2024 0003 577 jackson ave feecalculation 01",
 "size": 133029,
 "tag": "documents-2024-3"
+},
+"caa67a49-8fd1-4922-ae99-bb8b1cf26abe": {
+"asset": "P2026-0160__caa67a49__Affidavit_of_Performance-20261125-1119_signed_Affidavit_of_Performance-2026-11-25_v1.pdf",
+"case": "P2026-0160",
+"kind": "notice",
+"size": 385635,
+"tag": "documents-2026"
 },
 "caaeda9d-9232-40d4-930b-775e690939c3": {
 "asset": "P2023-0035__caaeda9d__6-25-24_JCPB_P2023-0035_72_Tonnele_Avenue.pdf",
@@ -46893,6 +46956,13 @@
 "size": 50344710,
 "tag": "documents-2025-2"
 },
+"d37ca7cd-79d1-4ef1-b99c-21c3cd6e6c10": {
+"asset": "P2026-0160__d37ca7cd__Resolution_-_Memorialized-RESO_P2025-0129_2859-2873_Kennedy_Blvd_B_10601_L_43-48-2026-10-12_v1.pdf",
+"case": "P2026-0160",
+"kind": "resolution",
+"size": 303703,
+"tag": "documents-2026"
+},
 "d38212e8-00d6-4b59-b915-338108f58423": {
 "asset": "P2024-0124__d38212e8__250107_538_Palisade_Ave_JCMUA_Addendum.pdf",
 "case": "P2024-0124",
@@ -47059,6 +47129,13 @@
 "kind": "other:jcpb p2025 0085, 622 summit avenue",
 "size": 385445,
 "tag": "documents-2025-2"
+},
+"d4556e78-7e46-482d-bac3-27efd0df3ea5": {
+"asset": "P2026-0160__d4556e78__Other-11.20.26_Email_Chain_re_DOAH_Confirmation_of_AH_Unit_Mix_v1.pdf",
+"case": "P2026-0160",
+"kind": "affordable",
+"size": 204401,
+"tag": "documents-2026"
 },
 "d45844fc-b33f-445d-afde-042ee92a028d": {
 "asset": "P2024-0076__d45844fc__Green_Area_Ratio_GAR_table-GAR-Worksheet-2024-08-23_v1.pdf",
@@ -47707,6 +47784,13 @@
 "kind": "notice",
 "size": 9155277,
 "tag": "documents-2024-2"
+},
+"d6aeef3d-8f9d-4ac3-91d3-b255c19b7a08": {
+"asset": "P2026-0143__d6aeef3d__Planning_Approved_Signature_Plans_-_CIVIL_admin_amd_P2026-0143.pdf",
+"case": "P2026-0143",
+"kind": "plans",
+"size": 12096047,
+"tag": "documents-2026"
 },
 "d6b6164a-dc47-4812-bbf4-8f0942849896": {
 "asset": "P2024-0096__d6b6164a__Survey-JOB_96-106_Cottage_Street_Jersey_City_ALL_COMBINED_003_-2024-05-17_v1.pdf",
@@ -51307,6 +51391,13 @@
 "size": 11176144,
 "tag": "documents-2025-3"
 },
+"e55eac7b-f334-48e0-8eec-22a158661ef1": {
+"asset": "P2026-0143__e55eac7b__Other-Other-NJDCA_Cert_for_eplans_dsig_mneuls_v1.pdf",
+"case": "P2026-0143",
+"kind": "other:other other njdca cert for eplans dsig mneuls v1",
+"size": 6717596,
+"tag": "documents-2026"
+},
 "e563ef5c-1a6a-4d7e-9a95-feeb51ba11f1": {
 "asset": "P2025-0185__e563ef5c__Other-2025-11-21_Holland_Gardens_-_Landscape_v1.pdf",
 "case": "P2025-0185",
@@ -51590,13 +51681,6 @@
 "kind": "plans",
 "size": 15752707,
 "tag": "documents-2025-2"
-},
-"e67c609e-7de7-4364-9d60-50f67f72104f": {
-"asset": "P2026-0183__e67c609e__Affidavit_of_Ownership-Affidavit_of_Ownership--41-43_Storms-2026-11-16_v1.pdf",
-"case": "P2026-0183",
-"kind": "notice",
-"size": 134869,
-"tag": "documents-2026"
 },
 "e6811fa0-05d3-412e-9408-7d3075484da3": {
 "asset": "P2024-0127__e6811fa0__RESO_P2024-0127_2965_Kennedy_Blvd_B_9403_L_14.pdf",
@@ -56047,6 +56131,13 @@
 "kind": "jcmua",
 "size": 158224,
 "tag": "documents-2023-2"
+},
+"fb0a3ffe-bf74-4545-b9a2-9fdbfcdda7e0": {
+"asset": "P2026-0143__fb0a3ffe__Other-Other-NJDCA_Cert_for_eplans-Landscape_v1.pdf",
+"case": "P2026-0143",
+"kind": "other:other other njdca cert for eplans landscape v1",
+"size": 6811246,
+"tag": "documents-2026"
 },
 "fb0c1d90-1bce-41af-b756-89d700fe1561": {
 "asset": "P2025-0198__fb0c1d90__Forestry_Comments_-_P2025-0198.docx",
