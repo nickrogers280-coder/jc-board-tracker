@@ -963,6 +963,13 @@
 "size": 251934,
 "tag": "documents-2025-3"
 },
+"048dc632-64a2-4377-9c06-c0640af62bdd": {
+"asset": "P2025-0264__048dc632__Other-DCA_Cert_Architectural_rev._112026__v1.pdf",
+"case": "P2025-0264",
+"kind": "plans",
+"size": 6319642,
+"tag": "documents-2025-3"
+},
 "049acecd-0c60-4f42-b9d3-482bd8bf64fc": {
 "asset": "P2025-0130__049acecd__STAFF_MEMO_P2025-0130_626_COMMUNIPAW_AVE.pdf",
 "case": "P2025-0130",
@@ -2169,7 +2176,7 @@
 "case": "P2025-0061",
 "kind": "resolution",
 "size": 239783,
-"tag": "documents-2025"
+"tag": "documents-2025-3"
 },
 "09c524f9-b4bd-490d-838d-535a0ec3a1c6": {
 "asset": "P23-084__09c524f9__Traffic_Assessment_Report-Traffic_Waiver_Approval_-_02_14_24_v1.pdf",
@@ -10311,6 +10318,13 @@
 "size": 705955,
 "tag": "documents-2023"
 },
+"2da47803-e6dd-41a0-a170-96a3b90c033b": {
+"asset": "P2025-0264__2da47803__Principal_Points_Statement-Statement_of_Principal_Points_rev.112426_-2026-11-30_v1.pdf",
+"case": "P2025-0264",
+"kind": "other:principal points statement statement of principal points ( )",
+"size": 119233,
+"tag": "documents-2025-3"
+},
 "2da7e3d8-9c2f-4819-ab31-b6a52486f446": {
 "asset": "P2024-0037__2da7e3d8__Signature_Sheri_Page_2_21_2024.jpg",
 "case": "P2024-0037",
@@ -11500,6 +11514,13 @@
 "size": 499335,
 "tag": "documents-2025-3"
 },
+"33382f5d-dbe9-4dd8-89d5-a231cfb9c005": {
+"asset": "P2025-0264__33382f5d__Resolution_-_Memorialized-Memorialized_PB_Resolution_P16-054_-2026-10-01_v1.pdf",
+"case": "P2025-0264",
+"kind": "resolution",
+"size": 458193,
+"tag": "documents-2025"
+},
 "33503dbb-8297-4043-95f5-024bf41c40cf": {
 "asset": "Z2024-0011__33503dbb__Notice_Packet_-_Proof_of_Service-Notice_Packet-_626_Palisade-2025-07-28_v1.pdf",
 "case": "Z2024-0011",
@@ -12554,6 +12575,13 @@
 "kind": "survey",
 "size": 348593,
 "tag": "documents-2025"
+},
+"37e2b683-d99d-46bd-b746-2f9932338b40": {
+"asset": "P2025-0264__37e2b683__Traffic_Assessment_Report-Traffic_Impact_Study_rev._112326__v1.pdf",
+"case": "P2025-0264",
+"kind": "traffic",
+"size": 27182646,
+"tag": "documents-2025-3"
 },
 "37e5d510-5139-4cd4-9d7a-8ea8fc373c72": {
 "asset": "P23-044__37e5d510__Zoning_Determination_Letter-ZDL_604-604_Communipaw_-2024-02-15_v1.pdf",
@@ -18055,6 +18083,13 @@
 "kind": "other:jcpb p2025 0110, 252 monticello avenue",
 "size": 363946,
 "tag": "documents-2025-2"
+},
+"5101074f-33ca-495d-9912-2ca8236a5644": {
+"asset": "P2026-0188__5101074f__BOARD_APPROVED_SIGN_SEAL_DWGS-COMBINED_1_.pdf",
+"case": "P2026-0188",
+"kind": "other:board approved sign & seal dwgs combined",
+"size": 382374191,
+"tag": "documents-2026"
 },
 "510d88cc-b1ac-433e-b814-2cf6ca86e763": {
 "asset": "P22-234__510d88cc__Subdivision_Plat-13-15_Jewett_Revised_Subd.-2024-07-25_v1.pdf",
@@ -25784,6 +25819,13 @@
 "kind": "plans",
 "size": 3273757
 },
+"739ceaa4-349d-4dba-a5d6-a7f0b820e087": {
+"asset": "P2025-0264__739ceaa4__Certified_200-foot_list-200ft_List_for_30_Journal_Square_100926_-2026-10-12_v1.pdf",
+"case": "P2025-0264",
+"kind": "notice",
+"size": 2910261,
+"tag": "documents-2025"
+},
 "73a177e0-6001-4260-85d9-78568bb2c587": {
 "asset": "P2026-0041__73a177e0__Resolution_-_Memorialized-PRIOR_APPROVAL_-_P21-026_-_Site_Plan_-_08_10_21-2026-03-18_v1.pdf",
 "case": "P2026-0041",
@@ -32804,13 +32846,6 @@
 "kind": "other:10% ownership disclosure form 10% disclosure (3 2025) 3411 j",
 "size": 30386,
 "tag": "documents-2025-3"
-},
-"929f0286-81e3-4f79-9970-615e4c09363d": {
-"asset": "P2025-0264__929f0286__Stormwater_Management_Report-Stormwater_Management_Report_121925-2025-12-19_v1.pdf",
-"case": "P2025-0264",
-"kind": "stormwater",
-"size": 37636787,
-"tag": "documents-2025"
 },
 "92b1ac73-8c36-481d-b70b-2af5d71a3792": {
 "asset": "P2025-0111__92b1ac73__SIGNED_Architectural_Plans-3089_J_F_Kennedy_Blvd_-_Architectural_Set_for_Building_Permit_05-23-2025-2025-06-16_v3.pdf",
@@ -43272,6 +43307,13 @@
 "size": 13698897,
 "tag": "documents-2025"
 },
+"c2d88a04-29f9-42e5-a10d-023ab6a9a49d": {
+"asset": "P2025-0264__c2d88a04__Other-DCA_Cert_Civil_Engineer_112026__v1.pdf",
+"case": "P2025-0264",
+"kind": "other:other dca cert (civil engineer) v1",
+"size": 6710174,
+"tag": "documents-2025-3"
+},
 "c2e5685c-7a98-4180-8bc2-c73cbfa168ab": {
 "asset": "P2024-0076__c2e5685c__Exhibit_-_Marked_at_Board_Hearing-2024.12.09_107_Morgan_Street_Planning_Board-2024-12-11_v1.pdf",
 "case": "P2024-0076",
@@ -44411,6 +44453,13 @@
 "kind": "forestry",
 "size": 13383,
 "tag": "documents-2025"
+},
+"c81129e4-25bc-48c2-b243-40eefc38c983": {
+"asset": "P2025-0264__c81129e4__Other-Structural_Engineering_Report_v1.pdf",
+"case": "P2025-0264",
+"kind": "engineering",
+"size": 3013162,
+"tag": "documents-2025-3"
 },
 "c81d3a8e-6587-4674-b414-0693eaf63294": {
 "asset": "P2024-0126__c81d3a8e__Survey-853_Jersey_Avenue_P2024-0126_-_Survey_-_Revised_9.20.24_-2024-10-29_v2.pdf",
@@ -45684,13 +45733,6 @@
 "kind": "plans",
 "size": 17221171,
 "tag": "documents-2024-3"
-},
-"cde6394a-392d-447b-bfaa-6e5654282020": {
-"asset": "P2025-0264__cde6394a__30_Journal_Square_-_Plan_Review_Report.pdf",
-"case": "P2025-0264",
-"kind": "plans",
-"size": 621296,
-"tag": "documents-2025"
 },
 "cded7919-eaed-40f3-a112-cb2576c0e4eb": {
 "asset": "P2025-0185__cded7919__Other-PS_S_NJDCA_Cert_for_eplans_v1.pdf",
@@ -49049,6 +49091,13 @@
 "size": 189745,
 "tag": "documents-2026"
 },
+"db7cd4d2-6eba-4ab4-8a58-ad14ebcb395d": {
+"asset": "P2025-0264__db7cd4d2__General_Development_Application-GDA_w_Rider_rev._112426_-2026-11-30_v1.pdf",
+"case": "P2025-0264",
+"kind": "application",
+"size": 794928,
+"tag": "documents-2025-3"
+},
 "db7de1ed-83ea-4a15-a38e-d7e4cf6bf2b3": {
 "asset": "P2023-0088__db7de1ed__GDA_Checklist_current.pdf",
 "case": "P2023-0088",
@@ -50890,7 +50939,7 @@
 "case": "Z2025-0084",
 "kind": "other:jcboa z2025 0084, 1811 jfk blvd.",
 "size": 357423,
-"tag": "documents-2025"
+"tag": "documents-2025-3"
 },
 "e39b3fdb-9d1f-4bd2-b8c4-7e79acb594fa": {
 "asset": "P2025-0024__e39b3fdb__Affidavit_of_Ownership-05_Affidavit_of_Ownership_215_Warren_Executed-2025-01-29_v1.pdf",
@@ -50960,6 +51009,13 @@
 "case": "P2026-0043",
 "kind": "other:p2026 0043 5558 communipaw ave arch plans planning approved ",
 "size": 33233559
+},
+"e3da7f40-e5d3-423f-8eea-05d5f8999f61": {
+"asset": "P2025-0264__e3da7f40__Other-Proposed_Easement_Agreement_26_Journal_30_Journal_DRAFT_113026__v1.pdf",
+"case": "P2025-0264",
+"kind": "other:other proposed easement agreement (26 journal 30 journal) (d",
+"size": 185145,
+"tag": "documents-2025-3"
 },
 "e3dbbf84-dada-4ca6-bd0d-e310115cbff2": {
 "asset": "P2024-0159__e3dbbf84__10_Ownership_disclosure_form-10_Disclosure_Form_-_08_05_24_1_-2024-08-13_v1.pdf",
@@ -56147,6 +56203,13 @@
 "kind": "jcmua",
 "size": 158224,
 "tag": "documents-2023-2"
+},
+"fafb6cf4-b7a7-46c6-a9c9-253f493654a2": {
+"asset": "P2025-0264__fafb6cf4__Arch_Change_Memo-Historic_Preservation_Change_Memo_112526_-2026-11-30_v1.pdf",
+"case": "P2025-0264",
+"kind": "other:arch change memo historic preservation change memo v1",
+"size": 924687,
+"tag": "documents-2025-3"
 },
 "fb0a3ffe-bf74-4545-b9a2-9fdbfcdda7e0": {
 "asset": "P2026-0143__fb0a3ffe__Other-Other-NJDCA_Cert_for_eplans-Landscape_v1.pdf",
