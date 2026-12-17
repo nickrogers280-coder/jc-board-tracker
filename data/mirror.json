@@ -963,13 +963,6 @@
 "size": 251934,
 "tag": "documents-2025-3"
 },
-"048dc632-64a2-4377-9c06-c0640af62bdd": {
-"asset": "P2025-0264__048dc632__Other-DCA_Cert_Architectural_rev._112026__v1.pdf",
-"case": "P2025-0264",
-"kind": "plans",
-"size": 6319642,
-"tag": "documents-2025-3"
-},
 "049acecd-0c60-4f42-b9d3-482bd8bf64fc": {
 "asset": "P2025-0130__049acecd__STAFF_MEMO_P2025-0130_626_COMMUNIPAW_AVE.pdf",
 "case": "P2025-0130",
@@ -6859,12 +6852,6 @@
 "kind": "resolution",
 "size": 217082,
 "tag": "documents-2026"
-},
-"1ebff00b-b2ce-4045-af64-5ffb24108768": {
-"asset": "P2026-0139__1ebff00b__Affidavit_of_Ownership-Affidavit_of_Ownership_-_Whiton_Street-2026-09-01_v1.pdf",
-"case": "P2026-0139",
-"kind": "notice",
-"size": 438295
 },
 "1ec0aa7b-c778-4e26-9c96-f1eb692c57d3": {
 "asset": "P2025-0056__1ec0aa7b__10_Ownership_disclosure_form-Forms_-_Ownership_Disclosure_Statement_-_181-189_Academy_LLC-2025-03-19_v1.pdf",
@@ -13743,6 +13730,13 @@
 "size": 706590,
 "tag": "documents-2024-2"
 },
+"3d1a99c1-7e01-4b97-b34e-71cb0f4cae7a": {
+"asset": "P2025-0051__3d1a99c1__Affidavit_of_Ownership-Affidavit_Ownership-2025-03-12_v1.pdf",
+"case": "P2025-0051",
+"kind": "notice",
+"size": 50956,
+"tag": "documents-2025-3"
+},
 "3d1b0339-a79f-469b-8094-20164bcb002e": {
 "asset": "P2025-0187__3d1b0339__RESO_P2025-0187_163-165_Newark_Ave_AMD_B_12704_L_15.pdf",
 "case": "P2025-0187",
@@ -14340,6 +14334,13 @@
 "case": "P2025-0001",
 "kind": "other:jcpb 08 p2025 0001 595 newark avenue mini",
 "size": 75954,
+"tag": "documents-2025-3"
+},
+"3fb5b4ae-e6c6-4bb1-b01b-4b2b06570a81": {
+"asset": "P2025-0051__3fb5b4ae__Property_Tax_Certificate-STATEMENT_OF_PAID_TAXES-2025-03-12_v1.pdf",
+"case": "P2025-0051",
+"kind": "tax-cert",
+"size": 126597,
 "tag": "documents-2025-3"
 },
 "3fb7c099-7779-4c05-9f87-681908016298": {
@@ -18147,6 +18148,13 @@
 "size": 30996780,
 "tag": "documents-2025-3"
 },
+"5145c0c0-bc32-4ee4-bf09-6778565af679": {
+"asset": "P2026-0144__5145c0c0__Survey-Survey_12_11_2026_776_West_Side-2026-12-13_v1.pdf",
+"case": "P2026-0144",
+"kind": "survey",
+"size": 502356,
+"tag": "documents-2026"
+},
 "5155adce-c5e8-4c7b-b55f-27b44dbcac32": {
 "asset": "P2025-0062__5155adce__Other-TLA24_120.36_FLOOD_ZONE_LETTER_v1.pdf",
 "case": "P2025-0062",
@@ -18397,6 +18405,13 @@
 "kind": "notice",
 "size": 101385,
 "tag": "documents-2026"
+},
+"52942974-b7af-4805-93b7-e32f94dbd360": {
+"asset": "P2025-0051__52942974__Water_Bill_Certificate-Water_Cleareance_35_Bleecker_St-2025-03-12_v1.pdf",
+"case": "P2025-0051",
+"kind": "other:water bill certificate water cleareance 35 bleecker st v1",
+"size": 45900,
+"tag": "documents-2025-3"
 },
 "52960ba2-be92-47b4-8db8-983efeb644e3": {
 "asset": "P2025-0065__52960ba2__Resolution_-_Memorialized-RESO_P2024-0067_213_Congress_St_SUB_B_1405_L_9-2025-04-04_v1.pdf",
@@ -18771,6 +18786,13 @@
 "case": "Z2026-0045",
 "kind": "other:jcboa z2026 0045, 64 sackett street",
 "size": 534914,
+"tag": "documents-2026"
+},
+"5419f40d-ffc0-420a-80de-162dc7f82058": {
+"asset": "P2026-0144__5419f40d__Other-NJDCA_Digital_Cert_v1.pdf",
+"case": "P2026-0144",
+"kind": "other:other njdca digital cert v1",
+"size": 6702273,
 "tag": "documents-2026"
 },
 "542ddc16-9388-46f3-b739-c0bcc49adf92": {
@@ -19513,6 +19535,13 @@
 "kind": "other:other 42 delmar rd basement laundry room v1",
 "size": 2904299,
 "tag": "documents-2025"
+},
+"57a308d5-3c80-4102-9e00-c787af525905": {
+"asset": "P2026-0139__57a308d5__Property_Tax_Certificate-Taxes_Paid_Certificate_dated_11_24_26-2026-12-10_v1.pdf",
+"case": "P2026-0139",
+"kind": "tax-cert",
+"size": 109844,
+"tag": "documents-2026"
 },
 "57aa42e0-8495-4e7d-a181-5da22dda3a4f": {
 "asset": "P22-234__57aa42e0__Property_Tax_Certificate-3-11-24_Certification_of_Payment_of_Taxes_1_-2024-05-15_v1.pdf",
@@ -25203,6 +25232,13 @@
 "size": 128340,
 "tag": "documents-2024-3"
 },
+"70ad62c1-0ffd-4646-8ffa-2fa02b407bac": {
+"asset": "Z2026-0041__70ad62c1__239_CENTRAL_AVE_-_REVIEW_LETTER_-_PDF.pdf",
+"case": "Z2026-0041",
+"kind": "jcmua",
+"size": 137490,
+"tag": "documents-2026"
+},
 "70ae28c7-5f86-423d-b146-c4df340f725a": {
 "asset": "P2023-0011__70ae28c7__Fee_calcluation_worksheet_CURRENT.pdf",
 "case": "P2023-0011",
@@ -25304,6 +25340,13 @@
 "case": "P2025-0011",
 "kind": "other:cover letter select medical 135 greene street initial submis",
 "size": 129742,
+"tag": "documents-2025-3"
+},
+"711b4a92-f38d-426b-9507-90f474a5ff64": {
+"asset": "P2025-0051__711b4a92__10_Ownership_disclosure_form-10_Percent_Disclosure-2025-03-12_v1.pdf",
+"case": "P2025-0051",
+"kind": "other:10% ownership disclosure form 10 percent disclosure v1",
+"size": 37831,
 "tag": "documents-2025-3"
 },
 "7121b18c-14bc-4a2e-b222-b215edc6fc82": {
@@ -29490,6 +29533,13 @@
 "kind": "forestry",
 "size": 1638186
 },
+"83981254-7289-4e16-944e-16d1c991e38f": {
+"asset": "P2025-0264__83981254__Stormwater_Management_Report-Stormwater_Management_Report_rev._050826_-2026-05-12_v1.pdf",
+"case": "P2025-0264",
+"kind": "stormwater",
+"size": 34249510,
+"tag": "documents-2025"
+},
 "839d237e-1860-468f-9634-f47d8901b651": {
 "asset": "P2025-0192__839d237e__Resolution_-_Memorialized-RESO_P21-093_85-87_Storms_Ave_b_15203-2025-09-19_v1.pdf",
 "case": "P2025-0192",
@@ -30518,6 +30568,13 @@
 "kind": "other:5 21015 jc submittal electronic sign and seal",
 "size": 15542900,
 "tag": "documents-2023-2"
+},
+"87b2c14b-2c02-4afd-ad34-7b7fe21e04c4": {
+"asset": "P2026-0139__87b2c14b__Notice_Sample___Draft-403_Whiton_Notice-2026-12-10_v1.pdf",
+"case": "P2026-0139",
+"kind": "notice",
+"size": 20964,
+"tag": "documents-2026"
 },
 "87bb2480-b364-4555-b62a-da52eac13abf": {
 "asset": "P2026-0099__87bb2480__Demolition_Determination_Memo-Demo_Determination_-_364_Fifth-2026-06-19_v1.pdf",
@@ -34112,6 +34169,13 @@
 "kind": "other:jcpb 09b p2025 0153 306 newark avenue",
 "size": 53341,
 "tag": "documents-2025-2"
+},
+"98a71368-78cc-470e-94a0-ab45080749e8": {
+"asset": "Z2026-0056__98a71368__166_Old_Bergen_Avenue_-_Plan_Review.docx",
+"case": "Z2026-0056",
+"kind": "plans",
+"size": 468819,
+"tag": "documents-2026"
 },
 "98ab489a-9526-473a-a1bf-b6d3d39a385c": {
 "asset": "P2024-0067__98ab489a__Cover_Letter_-Letter_to_Cameron_Black_-_213_Congress_Minor_Subdivision_3.27.24_15116991.1_-2024-03-27_v1.pdf",
@@ -44108,6 +44172,13 @@
 "size": 221644,
 "tag": "documents-2024-3"
 },
+"c634741c-c479-4ce5-9a9d-503cb05fcc87": {
+"asset": "P2025-0051__c634741c__Survey-Survey-2025-03-12_v1.pdf",
+"case": "P2025-0051",
+"kind": "survey",
+"size": 704355,
+"tag": "documents-2025-3"
+},
 "c63ce9d1-21f7-4265-8b14-f6df7b2adf10": {
 "asset": "Z2025-0033__c63ce9d1__GDA_Checklist_current_Z2025-0033_397_Liberty_Avenue.pdf",
 "case": "Z2025-0033",
@@ -44565,6 +44636,13 @@
 "kind": "jcmua",
 "size": 57866,
 "tag": "documents-2024-2"
+},
+"c8b67c9f-c280-4022-a2cf-1d6306ead6b4": {
+"asset": "P2025-0264__c8b67c9f__Historic_Preservation_Report-Historic_Architect_Preliminary_Preservation_Report_092926_-2026-10-01_v1.pdf",
+"case": "P2025-0264",
+"kind": "plans",
+"size": 22548880,
+"tag": "documents-2025"
 },
 "c8bc1a07-97be-4ffa-b327-22525fa5a3fb": {
 "asset": "P2024-0123__c8bc1a07__STAFF_MEMO_P2024-0123.pdf",
@@ -45511,6 +45589,13 @@
 "kind": "other:cover letter gda cover letter 84 v1",
 "size": 110144,
 "tag": "documents-2025-3"
+},
+"cc8257c0-cf73-4f60-bfa8-57acc1fe5f33": {
+"asset": "P2026-0139__cc8257c0__10_Ownership_disclosure_form-OWNERSHIP_DISCLOSURE_STATEMENT_18719265.1_-2026-12-10_v1.pdf",
+"case": "P2026-0139",
+"kind": "other:10% ownership disclosure form ownership disclosure statement",
+"size": 132134,
+"tag": "documents-2026"
 },
 "cc8b53cb-cdfd-472f-912b-7ea1e6fae7f2": {
 "asset": "P2023-0026__cc8b53cb__10-8-24_JCPB_P2023-0026_81_Palisade_Avenue.pdf",
@@ -53283,6 +53368,13 @@
 "kind": "other:130 central ave p2025 0186 (mua review)1",
 "size": 94838,
 "tag": "documents-2025"
+},
+"edbefb47-77ae-4a93-891f-f98716b5c8fd": {
+"asset": "P2025-0051__edbefb47__Zoning_Determination_Letter-ZDL-2025-000256_35_BLEECKER-2025-03-12_v1.pdf",
+"case": "P2025-0051",
+"kind": "other:zoning determination letter zdl 2025 35 bleecker v1",
+"size": 175263,
+"tag": "documents-2025-3"
 },
 "edd6c307-c859-4daf-b74c-33052a9148b7": {
 "asset": "P2025-0160__edd6c307__Shadow_Study___Visual_Impact_Assessment-25-0820_85-89_Ocean_ShadowStudy-2025-10-08_v1.pdf",
