@@ -4343,6 +4343,13 @@
 "size": 2113712,
 "tag": "documents-2024-2"
 },
+"139e717a-1305-465f-89c5-0a86394d8665": {
+"asset": "P2023-0115__139e717a__5-7-24_JCPB_P2023-0115_20_Columbus_Drive.pdf",
+"case": "P2023-0115",
+"kind": "other:jcpb p2023 0115, 20 columbus drive",
+"size": 521857,
+"tag": "documents-2023-2"
+},
 "13a07037-ea0b-415a-bc6f-e0c0df96d355": {
 "asset": "Z2025-0025__13a07037__Property_Tax_Certificate-Tax_Cert-_3411_JFK_3-2025_-2025-03-13_v1.pdf",
 "case": "Z2025-0025",
@@ -4649,13 +4656,6 @@
 "kind": "plans",
 "size": 20845260,
 "tag": "documents-2023"
-},
-"153b786c-6c5a-4e60-9237-9de91250468e": {
-"asset": "Z2025-0032__153b786c__General_Development_Application-271_Webster_-_Administrative_Amendment_-_red_brick_4.25.25-2025-04-25_v1.pdf",
-"case": "Z2025-0032",
-"kind": "application",
-"size": 135204,
-"tag": "documents-2025-2"
 },
 "153f3cde-5c2a-4a1d-979c-c3eaa99cee3e": {
 "asset": "P2024-0150__153f3cde__General_Development_Application-157_Newark_330_Barrow_Request_for_Administrative_Approval_for_changes_7.22.24_15493197.1",
@@ -5051,13 +5051,6 @@
 "case": "P2026-0123",
 "kind": "other:10% ownership disclosure form 06b 10 percent disclosure form",
 "size": 88815,
-"tag": "documents-2026"
-},
-"16f4a103-5ec5-453c-b030-771cccbe1224": {
-"asset": "P2026-0023__16f4a103__Affidavit_of_Ownership-20_Long_Slip_Administrative_Amendment_Final_Site_Plan_-_Affidavit_of_Ownership-2026-02-25_v1.pdf",
-"case": "P2026-0023",
-"kind": "plans",
-"size": 28986,
 "tag": "documents-2026"
 },
 "1704534c-9d37-41d5-aed9-c373af4c2b02": {
@@ -10290,6 +10283,13 @@
 "kind": "other:other 2861 kennedy blvd njdca cert for eplans langan v1",
 "size": 85154,
 "tag": "documents-2025-2"
+},
+"2d9c2115-8701-4356-84da-5da5ade14f97": {
+"asset": "P2023-0115__2d9c2115__RESO_P2023-0115_20_Columbus_Dr_Harborside_4_B_11603_L_29.pdf",
+"case": "P2023-0115",
+"kind": "other:reso p2023 0115 20 columbus dr harborside 4 b 11603 l 29",
+"size": 359094,
+"tag": "documents-2023-2"
 },
 "2d9d9a63-4bba-482a-a42e-380c749fe9ca": {
 "asset": "Z20-043__2d9d9a63__Principal_Points_Statement-Principal_Points_Statement_-_10_08_24_-_Recvd_10_08_24-2024-10-08_v1.pdf",
@@ -16668,13 +16668,6 @@
 "size": 141537,
 "tag": "documents-2024-3"
 },
-"4a3fe93f-b815-4e1e-86a0-82aaae5ec767": {
-"asset": "Z2025-0032__4a3fe93f__Planning_Approved_Signature_Set_-_Z2025-0032_-_271_Webster_Ave_Arch_Plan.pdf",
-"case": "Z2025-0032",
-"kind": "plans",
-"size": 1751643,
-"tag": "documents-2025-2"
-},
 "4a4bfa81-ca1f-43ee-b214-837cb4c5fc70": {
 "asset": "P2025-0183__4a4bfa81__Other-Rider_to_GDA_rev._072926__v1.pdf",
 "case": "P2025-0183",
@@ -17374,6 +17367,13 @@
 "case": "Z2024-0001",
 "kind": "staff-memo",
 "size": 949820,
+"tag": "documents-2024-3"
+},
+"4d7bd09e-c86a-46bb-b0c8-0b8416b7858b": {
+"asset": "P2024-0206__4d7bd09e__Architectural_Plans-Planning_Approved_Signature_Set_-_arch_P2024-0206_-2026-12-09_v1.pdf",
+"case": "P2024-0206",
+"kind": "plans",
+"size": 24270018,
 "tag": "documents-2024-3"
 },
 "4d86a4b0-00e0-421f-8654-b7cd6291009c": {
@@ -22216,13 +22216,6 @@
 "size": 875287,
 "tag": "documents-2023"
 },
-"63ebb395-c208-4c05-a483-cf1c858bec4e": {
-"asset": "Z2025-0033__63ebb395__Architectural_Plans-250516_397.Libtery_Ave-2025-05-16_v1.pdf",
-"case": "Z2025-0033",
-"kind": "plans",
-"size": 2717618,
-"tag": "documents-2025-2"
-},
 "63f11f3c-5653-4579-a501-3328274caac7": {
 "asset": "P2025-0084__63f11f3c__Other-Architect_DCA_Cert_v1.pdf",
 "case": "P2025-0084",
@@ -24665,13 +24658,6 @@
 "case": "P2026-0124",
 "kind": "other:other civil e cert v1",
 "size": 473178
-},
-"6e5c4527-2e53-4fb7-a294-09f141fb225e": {
-"asset": "Z2025-0033__6e5c4527__Green_Area_Ratio_GAR_table-GAR_Requirement-2025-04-30_v1.pdf",
-"case": "Z2025-0033",
-"kind": "other:green area ratio (gar) table gar requirement v1",
-"size": 18701,
-"tag": "documents-2025-2"
 },
 "6e6eec27-5d52-42e1-acbf-40f833d54187": {
 "asset": "P2025-0186__6e6eec27__General_Development_Application-GDA_Current_130_Central-2025-09-02_v1.pdf",
@@ -27749,13 +27735,6 @@
 "case": "Z2024-0055",
 "kind": "other:transcript jcboa z2024 0055 2 hoboken avenue v1",
 "size": 371903,
-"tag": "documents-2024"
-},
-"7bcb019f-974f-40b6-8a8e-adbe0951cfba": {
-"asset": "P2024-0206__7bcb019f__Planning_Approved_Signature_Set_-_arch_P2024-0206_.pdf",
-"case": "P2024-0206",
-"kind": "plans",
-"size": 24200933,
 "tag": "documents-2024"
 },
 "7bd323e1-f437-4892-b777-19abbbc105d3": {
@@ -32799,6 +32778,13 @@
 "size": 221584,
 "tag": "documents-2023"
 },
+"91e169bf-ceab-4806-81a0-8e48b4186c57": {
+"asset": "Z2026-0031__91e169bf__RESO_Z2026-0031_58_MCGOVERN_DR_APL_B_21506_L_3.01.pdf",
+"case": "Z2026-0031",
+"kind": "other:reso z2026 0031 58 mcgovern dr apl b 21506 l 3.01",
+"size": 240179,
+"tag": "documents-2026"
+},
 "920f2e50-8ca2-4b31-a333-279e14c0cb6a": {
 "asset": "Z2024-0055__920f2e50__10-24-24_JCBOA_Z2024-0055_2_Hoboken_Avenue.pdf",
 "case": "Z2024-0055",
@@ -37333,13 +37319,6 @@
 "size": 15163913,
 "tag": "documents-2023"
 },
-"a78aec7e-617e-4f49-9d20-bf767ed09def": {
-"asset": "Z2025-0032__a78aec7e__Affidavit_of_Ownership-218_Webster_JC_LLC_-_271_Webster_Ave_-_Affidavit_of_Ownership-2025-04-25_v1.pdf",
-"case": "Z2025-0032",
-"kind": "notice",
-"size": 235222,
-"tag": "documents-2025-2"
-},
 "a78c01e9-6802-44b6-ac3c-5065d42ec473": {
 "asset": "P2025-0048__a78c01e9__General_Development_Application-GDA_3-2025_-_590_grand_Subdivision-2025-03-09_v1.pdf",
 "case": "P2025-0048",
@@ -38084,13 +38063,6 @@
 "size": 39570,
 "tag": "documents-2023"
 },
-"aba45e46-931e-47f9-8a84-c0919641f261": {
-"asset": "Z2025-0032__aba45e46__Resolution_-_Memorialized-Resolution_-_Memorialized_-RESO_Z21-050_271_Webster_Ave_b_2301-2025-04-25_v1.pdf",
-"case": "Z2025-0032",
-"kind": "resolution",
-"size": 237226,
-"tag": "documents-2025-2"
-},
 "aba71dea-4754-4ecb-b16f-546167bcb1e2": {
 "asset": "P2025-0215__aba71dea__P2025-0215_-_Forestry_Comments.docx",
 "case": "P2025-0215",
@@ -38316,6 +38288,13 @@
 "case": "P2026-0037",
 "kind": "other:other at&t 2854 john f kennedy blvd approval history permits",
 "size": 13877360
+},
+"aca8a0fe-fbc9-495d-818b-059ca6577380": {
+"asset": "P2026-0023__aca8a0fe__Planning_Approved_Signature_Set_-_arch_P2026-0023_.pdf",
+"case": "P2026-0023",
+"kind": "plans",
+"size": 16646494,
+"tag": "documents-2026"
 },
 "acb4424b-6e1a-409f-b7e0-4fb48dfdf1f6": {
 "asset": "P2024-0088__acb4424b__Oppositions_Case_Evidence.pdf",
@@ -42242,13 +42221,6 @@
 "size": 1633196,
 "tag": "documents-2025-3"
 },
-"bd87c99e-1278-49d0-a83c-a8ae84caabe3": {
-"asset": "Z2025-0033__bd87c99e__Certified_200-foot_list-200_ft._list-2025-04-30_v1.pdf",
-"case": "Z2025-0033",
-"kind": "notice",
-"size": 1489634,
-"tag": "documents-2025-2"
-},
 "bd96835a-8ff1-4bd7-9df1-766c1020c6d2": {
 "asset": "P2026-0051__bd96835a__Property_Tax_Certificate-2132.00_Tax_Cert-2026-03-26_v1.pdf",
 "case": "P2026-0051",
@@ -42915,13 +42887,6 @@
 "kind": "survey",
 "size": 1271886,
 "tag": "documents-2024-3"
-},
-"c0c4b6b0-27df-4eb4-bfaa-4492e1688638": {
-"asset": "Z2025-0032__c0c4b6b0__Property_Tax_Certificate-Property_Tax_Certificate-218_Webster_JC_LLC_TRANSMITTAL-Mallory_Clark_-_Original_Tax_Cert-2024-",
-"case": "Z2025-0032",
-"kind": "tax-cert",
-"size": 198597,
-"tag": "documents-2025-2"
 },
 "c0c6b976-559e-4df3-af07-41102d4d4cf5": {
 "asset": "P2023-0060__c0c6b976__7-9-24_JCPB_P2023-0060_269_MLK_Drive.pdf",
@@ -44178,13 +44143,6 @@
 "kind": "survey",
 "size": 704355,
 "tag": "documents-2025-3"
-},
-"c63ce9d1-21f7-4265-8b14-f6df7b2adf10": {
-"asset": "Z2025-0033__c63ce9d1__GDA_Checklist_current_Z2025-0033_397_Liberty_Avenue.pdf",
-"case": "Z2025-0033",
-"kind": "application",
-"size": 309687,
-"tag": "documents-2025-2"
 },
 "c64e4ebb-8ccb-4e70-860c-c64df5fadc5f": {
 "asset": "Z2026-0015__c64e4ebb__Other-H14-043_v1.pdf",
@@ -48745,13 +48703,6 @@
 "kind": "other:reso p2024 0147 277 301 west side 19 23 fisk st",
 "size": 369346,
 "tag": "documents-2024-2"
-},
-"d9fba1c3-8058-40df-80eb-743cc0fdf2df": {
-"asset": "Z2025-0032__d9fba1c3__Fee_calcluation_worksheet_Z2025-0032.pdf",
-"case": "Z2025-0032",
-"kind": "other:fee calcluation worksheet z2025 0032",
-"size": 135832,
-"tag": "documents-2025-2"
 },
 "da09336d-526f-42f6-838e-cb2ce3374957": {
 "asset": "P2026-0080__da09336d__Affidavit_of_Ownership-Affidavit_Ownership-2026-05-14_v1.pdf",
