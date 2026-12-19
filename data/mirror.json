@@ -2169,7 +2169,7 @@
 "case": "P2025-0061",
 "kind": "resolution",
 "size": 239783,
-"tag": "documents-2025-3"
+"tag": "documents-2025-2"
 },
 "09c524f9-b4bd-490d-838d-535a0ec3a1c6": {
 "asset": "P23-084__09c524f9__Traffic_Assessment_Report-Traffic_Waiver_Approval_-_02_14_24_v1.pdf",
@@ -4154,7 +4154,7 @@
 "case": "Z2024-0062",
 "kind": "other:jcboa z2024 0062, 3489 jfk blvd.",
 "size": 448987,
-"tag": "documents-2024-3"
+"tag": "documents-2024"
 },
 "12c696b7-0bb0-4228-b6be-b2ec5745497f": {
 "asset": "Z2024-0023__12c696b7__Other_-H-24-0344_311_Varick_Street_Rear_Stair_COA_v1.pdf",
@@ -7579,6 +7579,13 @@
 "kind": "resolution",
 "size": 409185,
 "tag": "documents-2023"
+},
+"21de1f13-5e06-4031-9f43-1b953f52e2dd": {
+"asset": "P2025-0051__21de1f13__Principal_Points_Statement-2026-10-08_35-37_Bleecker_SPP-2026-11-11_v1.pdf",
+"case": "P2025-0051",
+"kind": "other:principal points statement 35 37 bleecker spp v1",
+"size": 356351,
+"tag": "documents-2025-2"
 },
 "21e076bd-c837-4475-ab4f-8445951e5c77": {
 "asset": "P23-043__21e076bd__Publication_Pkg_07032026_300_Communipaw.pdf",
@@ -13729,13 +13736,6 @@
 "kind": "other:other form v1",
 "size": 706590,
 "tag": "documents-2024-2"
-},
-"3d1a99c1-7e01-4b97-b34e-71cb0f4cae7a": {
-"asset": "P2025-0051__3d1a99c1__Affidavit_of_Ownership-Affidavit_Ownership-2025-03-12_v1.pdf",
-"case": "P2025-0051",
-"kind": "notice",
-"size": 50956,
-"tag": "documents-2025-3"
 },
 "3d1b0339-a79f-469b-8094-20164bcb002e": {
 "asset": "P2025-0187__3d1b0339__RESO_P2025-0187_163-165_Newark_Ave_AMD_B_12704_L_15.pdf",
@@ -22216,6 +22216,13 @@
 "size": 875287,
 "tag": "documents-2023"
 },
+"63ebb395-c208-4c05-a483-cf1c858bec4e": {
+"asset": "Z2025-0033__63ebb395__Architectural_Plans-250516_397.Libtery_Ave-2025-05-16_v1.pdf",
+"case": "Z2025-0033",
+"kind": "plans",
+"size": 2717618,
+"tag": "documents-2025-2"
+},
 "63f11f3c-5653-4579-a501-3328274caac7": {
 "asset": "P2025-0084__63f11f3c__Other-Architect_DCA_Cert_v1.pdf",
 "case": "P2025-0084",
@@ -24658,6 +24665,13 @@
 "case": "P2026-0124",
 "kind": "other:other civil e cert v1",
 "size": 473178
+},
+"6e5c4527-2e53-4fb7-a294-09f141fb225e": {
+"asset": "Z2025-0033__6e5c4527__Green_Area_Ratio_GAR_table-GAR_Requirement-2025-04-30_v1.pdf",
+"case": "Z2025-0033",
+"kind": "other:green area ratio (gar) table gar requirement v1",
+"size": 18701,
+"tag": "documents-2025-2"
 },
 "6e6eec27-5d52-42e1-acbf-40f833d54187": {
 "asset": "P2025-0186__6e6eec27__General_Development_Application-GDA_Current_130_Central-2025-09-02_v1.pdf",
@@ -34828,6 +34842,13 @@
 "size": 192685,
 "tag": "documents-2025"
 },
+"9baa7b23-bc1d-46c0-9686-cf9306d7b961": {
+"asset": "P2025-0051__9baa7b23__Traffic_Assessment_Report-TrafficRpt_35-37BleeckerStJC_111626-KLEIN_v1.pdf",
+"case": "P2025-0051",
+"kind": "traffic",
+"size": 1250374,
+"tag": "documents-2025-2"
+},
 "9bb08eda-dd7e-4eb9-bc77-395103b90570": {
 "asset": "P2025-0152__9bb08eda__MAP_Gateway_Rte_139_Rezoning_-_20250725.pdf",
 "case": "P2025-0152",
@@ -36683,6 +36704,13 @@
 "kind": "other:fee calcluation worksheet current",
 "size": 367148,
 "tag": "documents-2023-2"
+},
+"a4bc7ac3-7e50-4382-bb74-a05bd2b2e66c": {
+"asset": "P2025-0051__a4bc7ac3__Affidavit_of_Submission-Affidavit_Submission_v1.pdf",
+"case": "P2025-0051",
+"kind": "notice",
+"size": 41983,
+"tag": "documents-2025-2"
 },
 "a4bec88b-a441-43bf-b121-ab65bb48d36f": {
 "asset": "P20-042__a4bec88b__P20-042_Resolution_95_CC_Drive.pdf",
@@ -42221,6 +42249,13 @@
 "size": 1633196,
 "tag": "documents-2025-3"
 },
+"bd87c99e-1278-49d0-a83c-a8ae84caabe3": {
+"asset": "Z2025-0033__bd87c99e__Certified_200-foot_list-200_ft._list-2025-04-30_v1.pdf",
+"case": "Z2025-0033",
+"kind": "notice",
+"size": 1489634,
+"tag": "documents-2025-2"
+},
 "bd96835a-8ff1-4bd7-9df1-766c1020c6d2": {
 "asset": "P2026-0051__bd96835a__Property_Tax_Certificate-2132.00_Tax_Cert-2026-03-26_v1.pdf",
 "case": "P2026-0051",
@@ -44143,6 +44178,13 @@
 "kind": "survey",
 "size": 704355,
 "tag": "documents-2025-3"
+},
+"c63ce9d1-21f7-4265-8b14-f6df7b2adf10": {
+"asset": "Z2025-0033__c63ce9d1__GDA_Checklist_current_Z2025-0033_397_Liberty_Avenue.pdf",
+"case": "Z2025-0033",
+"kind": "application",
+"size": 309687,
+"tag": "documents-2025-2"
 },
 "c64e4ebb-8ccb-4e70-860c-c64df5fadc5f": {
 "asset": "Z2026-0015__c64e4ebb__Other-H14-043_v1.pdf",
@@ -50975,7 +51017,7 @@
 "case": "Z2025-0084",
 "kind": "other:jcboa z2025 0084, 1811 jfk blvd.",
 "size": 357423,
-"tag": "documents-2025-3"
+"tag": "documents-2025-2"
 },
 "e39b3fdb-9d1f-4bd2-b8c4-7e79acb594fa": {
 "asset": "P2025-0024__e39b3fdb__Affidavit_of_Ownership-05_Affidavit_of_Ownership_215_Warren_Executed-2025-01-29_v1.pdf",
